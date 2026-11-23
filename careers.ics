@@ -5,670 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:0e97ad10b3de76d566e979f01db6719c
-DTSTAMP:20261109T113030Z
-DTSTART:20261109T190000Z
-DTEND:20261109T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
- aduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:32c243af46cb61d50aad8ed9cd4ed5f6
-DTSTAMP:20261109T113030Z
-DTSTART:20261109T220000Z
-DTEND:20261109T233000Z
-SUMMARY:PCA Resume Workshop & Review Session
-LOCATION:Robertson Hall 001
-DESCRIPTION:Are you applying for internships and want to polish your resu
- me? Join Peer Career Advisers (PCAs) to learn about crafting your resume
-  (5-5:30 p.m.) and for resume reviews (5:30-6:30 p.m.).\nhttps://careerd
- evelopment.princeton.edu/events/pca-resume-workshop-review-session
-URL:https://careerdevelopment.princeton.edu/events/pca-resume-workshop-re
- view-session
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:fb36b9c5f4ba417ab0c628ecae81f856
-DTSTAMP:20261109T113030Z
-DTSTART:20261110T190000Z
-DTEND:20261110T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
- aduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b53c0363219060dd7ea2da2f9d0f1691
-DTSTAMP:20261109T113030Z
-DTSTART:20261110T190000Z
-DTEND:20261110T210000Z
-SUMMARY:Sculptor Capital Management Coffee Chats
-LOCATION:Center for Career Development
-DESCRIPTION:Sculptor Capital LP is a leading global alternative asset man
- agement firm providing investment products in a range of areas including
-  multi-strategy\, credit and real estate. With offices in New York\, Lon
- don\, and Hong Kong\, the Company serves global clients through commingl
- ed funds\, separate accounts and specialized products.\nhttps://careerde
- velopment.princeton.edu/events/sculptor-capital-management-coffee-chats
-URL:https://careerdevelopment.princeton.edu/events/sculptor-capital-manag
- ement-coffee-chats
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:4a188f4a4a2d9631e6d90c494a4d4a16
-DTSTAMP:20261109T113030Z
-DTSTART:20261110T213000Z
-DTEND:20261110T223000Z
-SUMMARY:Princeton Internship\, Fellowship and Funding Opportunities
-LOCATION:Frist Campus Center - MPR B&C
-DESCRIPTION:Princeton offers hundreds of summer internships\, research an
- d funding opportunities\, both domestic (United States) and internationa
- l.\nhttps://careerdevelopment.princeton.edu/events/princeton-internship-
- fellowship-and-funding-opportunities-0
-URL:https://careerdevelopment.princeton.edu/events/princeton-internship-f
- ellowship-and-funding-opportunities-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:baaf1db2e199ede6374554543ef5db30
-DTSTAMP:20261109T113030Z
-DTSTART:20261110T230000Z
-DTEND:20261111T000000Z
-SUMMARY:Sculptor Real Estate Information Session
-LOCATION:Julis Romo Rabinowitz Building 017
-DESCRIPTION:Sculptor Real Estate would like to invite students with an in
- terest in real estate investing to meet with members of its team. The Re
- al Estate team will walk through a case study\, give an overview of the 
- life of an Analyst and share details about the recruitment process for t
- he Summer 2028 Real estate internship.\nhttps://careerdevelopment.prince
- ton.edu/events/sculptor-real-estate-information-session
-URL:https://careerdevelopment.princeton.edu/events/sculptor-real-estate-i
- nformation-session
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:c30a9a8c8625518f36e0d06bc8c4e796
-DTSTAMP:20261109T113030Z
-DTSTART:20261111T163000Z
-DTEND:20261111T184500Z
-SUMMARY:STEM Tabling Session
-LOCATION:Briger Hall - C102 Atrium
-DESCRIPTION:From career exploration to making decisions on internship/job
-  offers and everything in between\, stop by the table to chat and learn 
- how the Center for Career Development can support you.\nhttps://careerde
- velopment.princeton.edu/events/stem-tabling-session-0
-URL:https://careerdevelopment.princeton.edu/events/stem-tabling-session-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:f8a05a5beb0855ee907744f2aaf5d5f8
-DTSTAMP:20261109T113030Z
-DTSTART:20261111T190000Z
-DTEND:20261111T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
- aduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:76768689421da4a3c37bc964b799fa37
-DTSTAMP:20261109T113030Z
-DTSTART:20261111T213000Z
-DTEND:20261111T223000Z
-SUMMARY:Career Development at SEAS: Applying to Jobs and Internships
-LOCATION:Friend Center 113
-DESCRIPTION:Join STEM advisers from the Center for Career Development for
-  a session on how to approach your job and internship search with confid
- ence\, learn best practices for using AI responsibly throughout the appl
- ication process.\nhttps://careerdevelopment.princeton.edu/events/career-
- development-seas-applying-jobs-and-internships
-URL:https://careerdevelopment.princeton.edu/events/career-development-sea
- s-applying-jobs-and-internships
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:c02a5b40e781f725a76ada1f721dae60
-DTSTAMP:20261109T113030Z
-DTSTART:20261111T213000Z
-DTEND:20261111T223000Z
-SUMMARY:Princeton in Africa Alumni Panel
-LOCATION:Virtual
-DESCRIPTION:A panel of [Princeton in Africa Link is external](https://www
- .princetoninafrica.org/) alumni will share insights from their experienc
- es living and working in Africa\, as well as pursuing careers focused on
-  the continent.\nhttps://careerdevelopment.princeton.edu/events/princeto
- n-africa-alumni-panel
-URL:https://careerdevelopment.princeton.edu/events/princeton-africa-alumn
- i-panel
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:977941a88591002f78e03b8c07030c83
-DTSTAMP:20261102T113031Z
-DTSTART:20261111T233000Z
-DTEND:20261112T013000Z
-SUMMARY:J.P. Morgan Asset & Wealth Management Information Session
-LOCATION:Robertson Hall 016
-DESCRIPTION:J.P. Morgan Private Bank invites current freshmen and sophomo
- res to register for our Information Session to learn more about the U.S.
-  Private Bank. Please register using the J.P. Morgan registration link (
- https://jpmc.recsolu.com/app/collect/event/y0BQiwWvY9M1F1vheyRHBw/regist
- ration). Your registration is not confirmed unless you register. Partici
- pants will be invited to: - Hear from Princeton Alum about their careers
-  at J.P. Morgan. - Learn about the 2027 Summer Analyst Program and the r
- ecruiting process. - Have an opportunity to ask questions about the Priv
- ate Bank. Students from all majors and backgrounds are welcome to join o
- ur global team.\nRegister: https://app.joinhandshake.com/edu/events/2051
- 831\nhttps://careerdevelopment.princeton.edu/events/jp-morgan-asset-weal
- th-management-information-session
-URL:https://careerdevelopment.princeton.edu/events/jp-morgan-asset-wealth
- -management-information-session
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:822af45bdf20031068076648bcbfc334
-DTSTAMP:20261102T113031Z
-DTSTART:20261112T010000Z
-DTEND:20261112T030000Z
-SUMMARY:PCA Chats at Frist Late Meal
-LOCATION:Frist Campus Center\, A level
-DESCRIPTION:Do you have questions about resumes\, cover letters\, LinkedI
- n\, networking or internship searches? Curious how the Center for Career
-  Development supports students? Stop by and talk to Peer Career Advisers
-  (PCAs) who are trained by the Center for Career Development. They can a
- nswer your questions and share their experiences from a peer perspective
- . This program is open to all Princeton University undergraduates regard
- less of identity. Email [careerdevelopment@princeton.edu](mailto:careerd
- evelopment@princeton.edu) to request accommodations at least two weeks p
- rior to the program.\nRegister: https://princeton.joinhandshake.com/stu/
- events?collection=ALL&eventFormat=HYBRID&sort=RELEVANCE&date=ALL&keyword
- =frist%20late%20meal\nhttps://careerdevelopment.princeton.edu/events/pca
- -chats-frist-late-meal-0
-URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist-late-m
- eal-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:42573e1fcac0042b1fbf9fad0f1f9768
-DTSTAMP:20261102T113031Z
-DTSTART:20261112T170000Z
-DTEND:20261112T180000Z
-SUMMARY:Salesforce Info & Networking Lunch
-LOCATION:36 University Place\, Suite 200
-DESCRIPTION:Join Salesforce for a networking lunch built for Princeton st
- udents who want to shape the future of AI and technology. You'll hear fr
- om Salesforce engineers and recent graduates on a panel about their care
- er paths\, the problems they're solving\, and what it's like to start yo
- ur career building at scale. The team will also share an overview of the
-  company\, the culture\, and the early-career opportunities at Salesforc
- e.\nAudience: Graduate Students\nRegister: https://princeton.joinhandsha
- ke.com/edu/events/2041207\nhttps://careerdevelopment.princeton.edu/event
- s/salesforce-info-networking-lunch
-URL:https://careerdevelopment.princeton.edu/events/salesforce-info-networ
- king-lunch
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:f9932440fe86aea41bdc17cd53d303ec
-DTSTAMP:20261102T113031Z
-DTSTART:20261112T190000Z
-DTEND:20261112T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:a5804a5d97bf35f27b7028efc3ed4e12
-DTSTAMP:20261102T113031Z
-DTSTART:20261112T220000Z
-DTEND:20261112T230000Z
-SUMMARY:PCA Networking Essentials
-LOCATION:Julis Romo Rabinowitz Building - 301
-DESCRIPTION:Networking is one of the most effective ways to learn about i
- ndustries\, explore career paths and build relationships. But what is it
- \, and how do you do it? This Peer Career Adviser (PCA) led workshop wil
- l help you approach networking with greater confidence and show you it c
- an become a valuable part of your career development. You'll encounter o
- ther situations during your time at Princeton and afterwards where these
-  skills are essential. In this workshop\, you will learn: - Why networki
- ng is important - How to build and maintain relationships - How to start
-  a meaningful conversation - How to use Princeton networking tools (e.g.
- \, Career Compass\, TigerNet) This event is co-sponsored by Princeton Un
- iversity Mentoring Program (PUMP). and Princeton University’s Center f
- or Career Development. This program is open to all Princeton University 
- undergraduates regardless of identity. Email careerdev\nRegister: https:
- //princeton.joinhandshake.com/edu/events/2045067\nhttps://careerdevelopm
- ent.princeton.edu/events/pca-networking-essentials
-URL:https://careerdevelopment.princeton.edu/events/pca-networking-essenti
- als
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:ce4b0377b383f62c9b71f9368cfabdea
-DTSTAMP:20261102T113031Z
-DTSTART:20261113T190000Z
-DTEND:20261113T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:46c62302fc6a8d5fb2c992a28e9c92aa
-DTSTAMP:20261102T113031Z
-DTSTART:20261113T203000Z
-DTEND:20261113T223000Z
-SUMMARY:PCA Chats at Frist
-LOCATION:Frist Campus Center\, 100 Level Table C2 (by Witherspoon Cafe)
-DESCRIPTION:Do you have questions about resumes\, cover letters\, LinkedI
- n\, networking or internship searches? Curious how the Center for Career
-  Development supports students? Stop by and talk to Peer Career Advisers
-  (PCAs) who are trained by the Center for Career Development - and grab 
- a treat at the Witherspoon Cafe\, on us. The PCAs can answer your questi
- ons and share their experiences from a peer perspective. This program is
-  open to all Princeton University undergraduates regardless of identity.
-  Email [careerdevelopment@princeton.edu](mailto:careerdevelopment@prince
- ton.edu) to request accommodations at least two weeks prior to the progr
- am.\nRegister: https://princeton.joinhandshake.com/stu/events?collection
- =ALL&eventFormat=HYBRID&sort=RELEVANCE&date=ALL&keyword=%22PCA%20Chats%2
- 0at%20Frist%22\nhttps://careerdevelopment.princeton.edu/events/pca-chats
- -frist
-URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:643e83e2b57e7360f2bf2de21de4150f
-DTSTAMP:20261102T113031Z
-DTSTART:20261116T190000Z
-DTEND:20261116T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:88e24ef98c2f7e01b66f8030f2a182e3
-DTSTAMP:20261102T113031Z
-DTSTART:20261116T213000Z
-DTEND:20261116T223000Z
-SUMMARY:Goldman Sachs at Princeton University - XIG Private Equity Spotli
- ght
-LOCATION:Julis Romo Rabinowitz Building A17
-DESCRIPTION:At Goldman Sachs\, we believe who you are makes you better at
-  what you do. We seek out people with all types of skills\, interests an
- d experiences. So\, whether you've been trading penny stocks since the e
- ighth grade or have never imagined a career in finance\, there's a place
-  for you here. For us\, it's all about bringing together people who are 
- curious\, collaborative and have the drive to make things possible for o
- ur clients and communities. Interested? We’d love to meet you - regist
- er to join us at our upcoming event (https://recruiting360.avature.net/c
- andidates?projectId=27144&source=Campus). Note\, you must register using
-  your school email in order to be considered.\nRegister: https://princet
- on.joinhandshake.com/edu/events/2046440\nhttps://careerdevelopment.princ
- eton.edu/events/goldman-sachs-princeton-university-xig-private-equity-sp
- otlight
-URL:https://careerdevelopment.princeton.edu/events/goldman-sachs-princeto
- n-university-xig-private-equity-spotlight
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:fa0185198b6bab164299ca0879a99f8d
-DTSTAMP:20261102T113031Z
-DTSTART:20261117T190000Z
-DTEND:20261117T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:5c7d970b8fa674157dbfc27bae7778c6
-DTSTAMP:20261102T113031Z
-DTSTART:20261117T213000Z
-DTEND:20261117T223000Z
-SUMMARY:Applying to Princeton Internship Programs
-DESCRIPTION:Princeton offers hundreds of summer internships\, research an
- d funding opportunities\, both domestic (United States) and internationa
- l. During this session\, you will learn: - How to prepare application ma
- terials that stand out - What selection processes look like - How to ide
- ntify which program(s)/position(s) may be the best fit for you based on 
- location\, budget and other factors This program is open to all Princeto
- n University undergraduates regardless of identity\, and co-sponsored by
-  multiple departments across campus. Email careerdevelopment@princeton.e
- du to request accommodations at least two weeks prior to the program.\nR
- egister: https://princeton.joinhandshake.com/edu/events/1979402\nhttps:/
- /careerdevelopment.princeton.edu/events/applying-princeton-internship-pr
- ograms
-URL:https://careerdevelopment.princeton.edu/events/applying-princeton-int
- ernship-programs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:cf130d446444d6028c71b2b31e26d0fe
-DTSTAMP:20261102T113031Z
-DTSTART:20261118T173000Z
-DTEND:20261118T183000Z
-SUMMARY:University of St. Andrews Business School Info Session
-LOCATION:Julis Romo Rabinowitz Building 397
-DESCRIPTION:Join Julie Brooks\, the director of postgraduate programs of 
- the business school at University of St. Andrews to learn about graduate
-  school opportunities at St. Andrews. Princeton Study Abroad Program sta
- ff will also be present to discuss studying abroad at St. Andrews for a 
- semester as a Princeton undergraduate student. Open to all majors. This 
- program is open to all Princeton University undergraduate students regar
- dless of identity. Email careerdevelopment@princeton.edu to request acco
- mmodations at least two weeks prior to the program.\nRegister: https://p
- rinceton.joinhandshake.com/edu/events/2045826\nhttps://careerdevelopment
- .princeton.edu/events/university-st-andrews-business-school-info-session
-URL:https://careerdevelopment.princeton.edu/events/university-st-andrews-
- business-school-info-session
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:200b3290dbeb1d7740dd51942aac76ad
-DTSTAMP:20261102T113031Z
-DTSTART:20261118T190000Z
-DTEND:20261118T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:dff3c6db7072cd63f3ea8791504d6dfa
-DTSTAMP:20261102T113031Z
-DTSTART:20261119T010000Z
-DTEND:20261119T030000Z
-SUMMARY:PCA Chats at Frist Late Meal
-LOCATION:Frist Campus Center\, A level
-DESCRIPTION:Do you have questions about resumes\, cover letters\, LinkedI
- n\, networking or internship searches? Curious how the Center for Career
-  Development supports students? Stop by and talk to Peer Career Advisers
-  (PCAs) who are trained by the Center for Career Development. They can a
- nswer your questions and share their experiences from a peer perspective
- . This program is open to all Princeton University undergraduates regard
- less of identity. Email [careerdevelopment@princeton.edu](mailto:careerd
- evelopment@princeton.edu) to request accommodations at least two weeks p
- rior to the program.\nRegister: https://princeton.joinhandshake.com/stu/
- events?collection=ALL&eventFormat=HYBRID&sort=RELEVANCE&date=ALL&keyword
- =frist%20late%20meal\nhttps://careerdevelopment.princeton.edu/events/pca
- -chats-frist-late-meal-0
-URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist-late-m
- eal-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:41244e978ba2309e64b68cb7b4a4093b
-DTSTAMP:20261102T113031Z
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:7251e4d2838fb2591e5ac1d33d86c62d
-DTSTAMP:20261102T113031Z
-DTSTART:20261119T213000Z
-DTEND:20261119T223000Z
-SUMMARY:IEW Undergraduate International Student Career Panel: Planning Me
- aningful Summers
-LOCATION:Frist Health Center\, McLain MPR
-DESCRIPTION:This program features international students sharing their su
- mmer experiences and advice. You will also learn steps to get ready to p
- lan your summer. Panelist information will be shared here in November. T
- his program is co-sponsored by the Davis International Center and open t
- o all Princeton University undergraduates regardless of identity. Email 
- careerdevelopment@princeton.edu to request accommodations at least two w
- eeks prior to the program.\nRegister: https://princeton.joinhandshake.co
- m/edu/events/1988851\nhttps://careerdevelopment.princeton.edu/events/iew
- -undergraduate-international-student-career-panel-planning-meaningful-su
- mmers-0
-URL:https://careerdevelopment.princeton.edu/events/iew-undergraduate-inte
- rnational-student-career-panel-planning-meaningful-summers-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:86e52976da6ab552950d54f3a1690506
-DTSTAMP:20261102T113031Z
-DTSTART:20261120T180000Z
-DTEND:20261120T210000Z
-SUMMARY:Resume Review Day
-LOCATION:Frist Campus Center - MPR A&B
-DESCRIPTION:Make sure your resume is ready for upcoming deadlines. During
-  this program\, you'll have a quick meeting with an adviser who will pro
- vide you with actionable feedback on how to improve your resume. Only on
- e resume per student will be reviewed during this event. If you need mor
- e documents to be reviewed or have questions about internship or job sea
- rch\, please come for drop-in advising (https://careerdevelopment.prince
- ton.edu/advising-programs/advising/drop-in-hours) (no appointment needed
- ) at the Center for Career Development or schedule an appointment (https
- ://careerdevelopment.princeton.edu/advising-programs/make-appointment). 
- This program is open to all Princeton University undergraduates regardle
- ss of identity. Email careerdevelopment@princeton.edu to request accommo
- dations at least two weeks prior to the program.\nRegister: https://prin
- ceton.joinhandshake.com/edu/events/1979422\nhttps://careerdevelopment.pr
- inceton.edu/events/resume-review-day
-URL:https://careerdevelopment.princeton.edu/events/resume-review-day
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:88bb0af7525316cb4c96e2a4671d7432
-DTSTAMP:20261102T113031Z
-DTSTART:20261120T190000Z
-DTEND:20261120T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:168ca70fe6b73309c3a93e5a3fe97b5c
-DTSTAMP:20261102T113031Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261123T190000Z
 DTEND:20261123T210000Z
 SUMMARY:Drop-in Advising for Undergraduate Students
@@ -676,20 +14,8 @@ LOCATION:Center for Career Development
 DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
   that do not require an appointment. In-person drop-ins for the fall sem
  ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m. Students are welcome to come at any point during those times that fit
-  their schedules. They are held at the Center for Career Development (ab
- ove the U-Store on 36 University Place). You can come to drop-ins to jus
- t talk through your interests and possible options\, you do not need to 
- have anything prepared to meet with an adviser. Common topics covered du
- ring drop-in sessions include: - How the Center for Career Development c
- an help you - Starting to explore career options - Resume and cover lett
- er reviews - Preparing for career fairs - Job/internship/fellowship appl
- ication help - Networking strategies and how to contact alumni - Plannin
- g for summer experiences and reflection This progr\nRegister: https://pr
- inceton.joinhandshake.com/stu/events?collection=ALL&eventFormat=IN_PERSO
- N&sort=RELEVANCE&date=ALL&keyword=Drop-in%20Advising%20for%20Undergradua
- te%20Students\nhttps://careerdevelopment.princeton.edu/events/drop-advis
- ing-undergraduate-students-28
+ m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
+ aduate-students-28
 URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
  duate-students-28
 STATUS:CONFIRMED
@@ -698,17 +24,19 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:3f4505aabcedaa9b944f5bd2b2534124
-DTSTAMP:20261102T113031Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261123T094019Z
+DTSTART:20261201T050000Z
+DTEND:20261202T050000Z
 SUMMARY:Internships in Global Health\, Center for Health and Wellbeing - 
  Application Deadline
 DESCRIPTION:Fully-funded summer internships in the U.S. and abroad that e
  xplore multidisciplinary aspects of global health for students in the so
  cial sciences\, natural sciences\, humanities and engineering\, both pre
- -med and not. Apply by December 1\, 2026.\nAudience: Graduate Students\n
- https://careerdevelopment.princeton.edu/events/internships-global-health
- -center-health-and-wellbeing-application-deadline
+ -med and not. Apply by December 1\, 2026. - Graduate Students - Undergra
+ duate Students [Internship Deadline](https://careerdevelopment.princeton
+ .edu/event-category/internship-deadline) Dec 2\nAudience: Graduate Stude
+ nts\nhttps://careerdevelopment.princeton.edu/events/internships-global-h
+ ealth-center-health-and-wellbeing-application-deadline
 URL:https://careerdevelopment.princeton.edu/events/internships-global-hea
  lth-center-health-and-wellbeing-application-deadline
 STATUS:CONFIRMED
@@ -716,8 +44,26 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:65576bbc784908f9b10a76b406f4c902
+DTSTAMP:20261123T094019Z
+DTSTART:20261202T220000Z
+DTEND:20261202T230000Z
+SUMMARY:PCA Resume Reviews
+LOCATION:TBD
+DESCRIPTION:Looking to polish your resume before your next internship or 
+ job application? Get a personalized\, one-on-one resume review from a Pe
+ er Career Adviser (PCA). They'll provide advice on strengthening your re
+ sume and highlighting your skills and experiences. This event is open to
+  all undergraduate students regardless of\nhttps://careerdevelopment.pri
+ nceton.edu/events/pca-resume-reviews
+URL:https://careerdevelopment.princeton.edu/events/pca-resume-reviews
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:b66a97675dc84d55b83e73c252020a34
-DTSTAMP:20261109T113030Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261202T233000Z
 DTEND:20261203T003000Z
 SUMMARY:Lazard Information Session (2028 Summer Analyst Recruiting)
@@ -725,18 +71,8 @@ LOCATION:Lewis Library 120
 DESCRIPTION:Princeton undergraduate sophomores are invited to attend Laza
  rd's on‑campus information session. This is an opportunity to learn ab
  out Lazard’s Financial Advisory business and network in person with th
- e banking team. This event is intended for sophomores interested in the 
- recruiting process for the 2028 Investment Banking Summer Analyst Progra
- m. Applications for Lazard’s 2028 Summer Analyst Program are available
-  on the Lazard career site (https://urldefense.com/v3/__https://lazard-c
- areers.tal.net/vx/lang-en-GB/appcentre-ext/brand-4/candidate/jobboard/va
- cancy/2/adv/?f_Item_Opportunity_84825_lk=749&amp\;f_Item_Opportunity_133
- 529_lk=519869&amp\;f_Item_Opportunity_133529_lk=519870__\;!!LIr3w8kk_Xxm
- !tUMlAtJVov2n9u3ovWvGI40L_E3DReDw_3zRii_yjr7m_C1AzlyO65V0ug_-4mTrSqhgp0-
- zSmROURPtXneVyZsr9QAC$). The application deadline is Friday\, January 15
- .\nRegister: https://princeton.joinhandshake.com/edu/events/2047305\nhtt
- ps://careerdevelopment.princeton.edu/events/lazard-information-session-2
- 028-summer-analyst-recruiting
+ e banking team.\nhttps://careerdevelopment.princeton.edu/events/lazard-i
+ nformation-session-2028-summer-analyst-recruiting
 URL:https://careerdevelopment.princeton.edu/events/lazard-information-ses
  sion-2028-summer-analyst-recruiting
 STATUS:CONFIRMED
@@ -745,23 +81,16 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:8fa3a30f72805b98ab06777449dc72eb
-DTSTAMP:20261102T113031Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
 SUMMARY:PCA Chats at Frist Late Meal
 LOCATION:Frist Campus Center\, A level
-DESCRIPTION:Do you have questions about resumes\, cover letters\, LinkedI
- n\, networking or internship searches? Curious how the Center for Career
-  Development supports students? Stop by and talk to Peer Career Advisers
-  (PCAs) who are trained by the Center for Career Development. They can a
- nswer your questions and share their experiences from a peer perspective
- . This program is open to all Princeton University undergraduates regard
- less of identity. Email [careerdevelopment@princeton.edu](mailto:careerd
- evelopment@princeton.edu) to request accommodations at least two weeks p
- rior to the program.\nRegister: https://princeton.joinhandshake.com/stu/
- events?collection=ALL&eventFormat=HYBRID&sort=RELEVANCE&date=ALL&keyword
- =frist%20late%20meal\nhttps://careerdevelopment.princeton.edu/events/pca
- -chats-frist-late-meal-0
+DESCRIPTION:Stop by and talk to Peer Career Advisers (PCAs) who are train
+ ed by the Center for Career Development. They can answer your career dev
+ elopment questions and share their experiences from a peer perspective.\
+ nhttps://careerdevelopment.princeton.edu/events/pca-chats-frist-late-mea
+ l-0
 URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist-late-m
  eal-0
 STATUS:CONFIRMED
@@ -770,25 +99,17 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:3c17ec395da8b6b0586aa74eab99be88
-DTSTAMP:20261109T113030Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261204T170000Z
 DTEND:20261204T183000Z
 SUMMARY:From Blueprint to Built: Inside Construction Management and Desig
  n-Build
 LOCATION:Center for Career Development
-DESCRIPTION:How does an idea become a building? Join Shawmut Design and C
- onstruction for an inside look at the people\, decisions and collaborati
- on that bring projects to life. This session will introduce Shawmut and 
- explore the roles of a general contractor\, construction manager and des
- ign-builder—from early planning and budgeting through construction and
-  turnover. A deeper dive into design-build will explain how this particu
- lar project delivery method brings design and construction together unde
- r one contract\, how it differs from other delivery methods and how this
-  integrated approach can support collaboration\, cost control\, and fast
- er project delivery. This event is in collaboration with the Princeton U
- niversity Student Chapter of ASCE.\nRegister: https://princeton.joinhand
- shake.com/edu/events/2060220\nhttps://careerdevelopment.princeton.edu/ev
- ents/blueprint-built-inside-construction-management-and-design-build
+DESCRIPTION:This session will introduce Shawmut and explore the roles of 
+ a general contractor\, construction manager and design-builder—from ea
+ rly planning and budgeting through construction and turnover.\nhttps://c
+ areerdevelopment.princeton.edu/events/blueprint-built-inside-constructio
+ n-management-and-design-build
 URL:https://careerdevelopment.princeton.edu/events/blueprint-built-inside
  -construction-management-and-design-build
 STATUS:CONFIRMED
@@ -797,25 +118,78 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:1e258edf62518684860956d67750a879
-DTSTAMP:20261102T113031Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261204T203000Z
 DTEND:20261204T223000Z
 SUMMARY:PCA Chats at Frist
 LOCATION:Frist Campus Center\, 100 Level Table C2 (by Witherspoon Cafe)
-DESCRIPTION:Do you have questions about resumes\, cover letters\, LinkedI
- n\, networking or internship searches? Curious how the Center for Career
-  Development supports students? Stop by and talk to Peer Career Advisers
-  (PCAs) who are trained by the Center for Career Development - and grab 
- a treat at the Witherspoon Cafe\, on us. The PCAs can answer your questi
- ons and share their experiences from a peer perspective. This program is
-  open to all Princeton University undergraduates regardless of identity.
-  Email [careerdevelopment@princeton.edu](mailto:careerdevelopment@prince
- ton.edu) to request accommodations at least two weeks prior to the progr
- am.\nRegister: https://princeton.joinhandshake.com/stu/events?collection
- =ALL&eventFormat=HYBRID&sort=RELEVANCE&date=ALL&keyword=%22PCA%20Chats%2
- 0at%20Frist%22\nhttps://careerdevelopment.princeton.edu/events/pca-chats
- -frist
+DESCRIPTION:Stop by and talk to Peer Career Advisers (PCAs) who are train
+ ed by the Center for Career Development - and grab a treat at the Wither
+ spoon Cafe\, on us. The PCAs can answer your questions and share their e
+ xperiences from a peer perspective.\nhttps://careerdevelopment.princeton
+ .edu/events/pca-chats-frist
 URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:53792a53cef4da36d839e8b42c65d309
+DTSTAMP:20261123T094019Z
+DTSTART:20261207T050000Z
+DTEND:20261208T050000Z
+SUMMARY:International Internship Program (IIP) - Application Deadline
+DESCRIPTION:Generously-funded\, summer internships in various industries 
+ and occupations in over 50 countries. Internships are funded by the Univ
+ ersity and will be no more than eight weeks. IIP offers students the opp
+ ortunity to fulfill academic and pre-professional goals while living and
+  working abroad. Interns have held positions in government\, media\, edu
+ cation\, public health and nongovernmental organizations\, as well as fi
+ nancial and research institutions. Remote opportunities are also availab
+ le. Apply by December 7\, 2026.\nhttps://careerdevelopment.princeton.edu
+ /events/international-internship-program-iip-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/international-internsh
+ ip-program-iip-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:832e4fda1e4aabb84dcc71077043d822
+DTSTAMP:20261123T094019Z
+DTSTART:20261211T150000Z
+DTEND:20261211T230000Z
+SUMMARY:Arts at Work: Script to Screen
+LOCATION:Lewis Arts Complex
+DESCRIPTION:Take a deep dive into the ins and outs of Hollywood careers\,
+  featuring Princeton alumni working in entertainment.\nhttps://careerdev
+ elopment.princeton.edu/events/arts-work-script-screen
+URL:https://careerdevelopment.princeton.edu/events/arts-work-script-scree
+ n
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e0dec50691a8375aefce453863249f2e
+DTSTAMP:20261123T094019Z
+DTSTART:20270103T050000Z
+DTEND:20270104T050000Z
+SUMMARY:Project 55 Fellowship Program (Princeton AlumniCorps) - Applicati
+ on Deadline
+DESCRIPTION:The Project 55 Fellowship is a 12-month journey where recent 
+ Princeton graduates complete yearlong substantive work in the public sec
+ tor while developing the knowledge\, skills\, and values for life-long c
+ ivic engagement and commitment to social change across all professions. 
+ Apply by January 3\, 2027 - Alumni - Undergraduate Students [Fellowship 
+ Deadline](https://careerdevelopment.princeton.edu/event-category/fellows
+ hip-deadline) Princeton University is committed to equal opportunity and
+  non-discrimination. To maximize excellence\, we seek talent from all se
+ gments of American society and the worl\nAudience: Alumni\nhttps://caree
+ rdevelopment.princeton.edu/events/project-55-fellowship-program-princeto
+ n-alumnicorps-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/project-55-fellowship-
+ program-princeton-alumnicorps-application-deadline
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

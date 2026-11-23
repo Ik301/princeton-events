@@ -5,46 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:4ab12bf88c9a0c345a1b19ff97bbb479
-DTSTAMP:20260920T025617Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261114
-SUMMARY:Pumpkin Puzzler
-LOCATION:Class of 1986 Fitness & Wellness Center / Wilkinson Fitness Cent
- er (Meadows Campus)
-DESCRIPTION:[Engagement Activity]\n**Guess the weight of the pumpkin for 
- Campus Rec Swag!** Gym Members guess the weight of a pumpkin. The person
-  with the closest guess\, wins Campus Rec Swag. Participants Must: Stop 
- at the Front Desk of the Class of 1986 Fitness & Wellness Center or Wilk
- inson Fitness Center (Meadows Campus)Scan the Pumpkin Puzzler QR\nhttps:
- //campusrec.princeton.edu/events/pumpkin-puzzler-0
-URL:https://campusrec.princeton.edu/events/pumpkin-puzzler-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:35d6dd297fd132881c20e00586ed9cb8
-DTSTAMP:20260920T025055Z
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:2026 Tiger Trot for Hunger: 5k Run/Walk
-LOCATION:Dillon Gym
-DESCRIPTION:The Tiger Trot for Hunger 5k Run/Walk is an annual event\, ho
- sted by Princeton University Campus Recreation\, to benefit [Arm In Arm 
- Link is external](https://arminarm.org/about/) - a local non-profit orga
- nization that helps Mercer County citizens in need of food\, housing\, a
- nd job support.\nhttps://campusrec.princeton.edu/events/2026-tiger-trot-
- hunger-5k-runwalk
-URL:https://campusrec.princeton.edu/events/2026-tiger-trot-hunger-5k-runw
- alk
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:de1b08ad9325f980a9c554a96701c69c
-DTSTAMP:20261026T103034Z
+DTSTAMP:20261123T094019Z
 DTSTART:20261201T050000Z
 DTEND:20261202T050000Z
 SUMMARY:2026 Giving Tuesday
@@ -70,7 +32,7 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:ce77411e4d64df89b07e1df69354c42f
-DTSTAMP:20260920T025617Z
+DTSTAMP:20261123T094019Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261205
 SUMMARY:Winter Fitness Fest
