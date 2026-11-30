@@ -5,442 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:b3441622bf3a1cdc3d1c35e15f21379f
-DTSTAMP:20261116T094017Z
-DTSTART:20261123T120000Z
-DTEND:20261123T130000Z
-SUMMARY:Site: Exhibition by Carlos Agredano
-DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
- rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
- mplex.Site follows the history of the chemical industry in twentieth-cen
- tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
- unitions to American border enforcement and the United States military. 
- Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
- os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
- acy both at home and abroad. In response to the negative environmental i
- mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
- u/events/2026/site-exhibition-carlos-agredano-12
-URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
- -12
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:706be658cdc8170f72fc8831b31dce9f
-DTSTAMP:20261116T094017Z
-DTSTART:20261123T164500Z
-DTEND:20261123T174500Z
-SUMMARY:RCA Information Session
-DESCRIPTION:Information session for sophomore and junior students interes
- ted in applying to the Residential College Adviser position for academic
-  year 2027-2028\nhttps://www.princeton.edu/events/2026/rca-information-s
- ession
-URL:https://www.princeton.edu/events/2026/rca-information-session
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:3b742e335c143418c78f7b37312511e0
-DTSTAMP:20261109T113030Z
-DTSTART:20261123T171500Z
-DTEND:20261123T181500Z
-SUMMARY:MOL530 Butler Seminar Series
-DESCRIPTION:Molecular Biology Butler Seminar\nhttps://www.princeton.edu/e
- vents/2026/mol530-butler-seminar-series
-URL:https://www.princeton.edu/events/2026/mol530-butler-seminar-series
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:168ca70fe6b73309c3a93e5a3fe97b5c
-DTSTAMP:20261123T094019Z
-DTSTART:20261123T190000Z
-DTEND:20261123T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
- aduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:5208ac7c3d88033789ce9d8d9a39dba3
-DTSTAMP:20261109T113030Z
-DTSTART:20261123T213000Z
-DTEND:20261123T223000Z
-SUMMARY:Civic Leadership Council (Pace) Weekly Meeting
-DESCRIPTION:Weekly meeting for the Civic Leadership Council (Pace Center)
- \nhttps://www.princeton.edu/events/2026/civic-leadership-council-pace-we
- ekly-meeting-10
-URL:https://www.princeton.edu/events/2026/civic-leadership-council-pace-w
- eekly-meeting-10
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b8991d8cad534c5c19d81e6f67cc4202
-DTSTAMP:20261123T094019Z
-DTSTART:20261124T000000Z
-DTEND:20261124T010000Z
-SUMMARY:Thanksgiving Service
-LOCATION:Chapel
-DESCRIPTION:All are welcome to this Thanksgiving Worship Service in the U
- niversity Chapel\, sponsored by the Office of Religious Life and Princet
- on Clergy Association.\nhttps://chapel.princeton.edu/events/thanksgiving
- -service
-URL:https://chapel.princeton.edu/events/thanksgiving-service
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:134ba8651e45c8f04fa3598bd4e55445
-DTSTAMP:20261109T113030Z
-DTSTART:20261124T000000Z
-DTEND:20261124T010000Z
-SUMMARY:Community Thanksgiving Worship Service
-DESCRIPTION:All are welcome to this Thanksgiving Worship Service in the U
- niversity Chapel\, sponsored by the Office of Religious Life and Princet
- on Clergy Association.\nhttps://www.princeton.edu/events/2026/community-
- thanksgiving-worship-service
-URL:https://www.princeton.edu/events/2026/community-thanksgiving-worship-
- service
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:849adead434a5943453609be80af1ffc
-DTSTAMP:20261109T113030Z
-DTSTART:20261124T004500Z
-DTEND:20261124T014500Z
-SUMMARY:PCF Frosh Bible study
-DESCRIPTION:Princeton Christian Fellowship small group Bible study for fi
- rst year Princeton University students\nhttps://www.princeton.edu/events
- /2026/pcf-frosh-bible-study-8
-URL:https://www.princeton.edu/events/2026/pcf-frosh-bible-study-8
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:ca43e8094545dea87958ee11445e1bbc
-DTSTAMP:20261116T094017Z
-DTSTART:20261124T120000Z
-DTEND:20261124T130000Z
-SUMMARY:Site: Exhibition by Carlos Agredano
-DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
- rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
- mplex.Site follows the history of the chemical industry in twentieth-cen
- tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
- unitions to American border enforcement and the United States military. 
- Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
- os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
- acy both at home and abroad. In response to the negative environmental i
- mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
- u/events/2026/site-exhibition-carlos-agredano-13
-URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
- -13
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b7264eea06029928a43cc963630b4271
-DTSTAMP:20261109T113030Z
-DTSTART:20261124T153000Z
-DTEND:20261124T163000Z
-SUMMARY:Women's Ice Hockey vs Delaware
-DESCRIPTION:Women's Ice Hockey vs Delaware\nhttps://www.princeton.edu/eve
- nts/2026/womens-ice-hockey-vs-delaware
-URL:https://www.princeton.edu/events/2026/womens-ice-hockey-vs-delaware
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:58698317e83a0c67634a690d4d032b4b
-DTSTAMP:20261109T113030Z
-DTSTART:20261124T173000Z
-DTEND:20261124T183000Z
-SUMMARY:Guided tour: The Art of Japanese Publishing
-DESCRIPTION:A 30-minute guided tour of the latest exhibition in the Milbe
- rg Gallery in Firestone Library at Princeton University. Tours meet in t
- he lobby of Firestone Library. The advent of commercial publishing in 17
- th-century Japan completely revolutionized the Japanese art tradition. F
- or the first time\, art was not exclusively created for the upper classe
- s who could afford to commission it for private use. Marquand Library ce
- lebrates the art of Japanese publishing in this exhibition with selectio
- ns from our collection of rare Japanese illustrated books. Join us for 
- “The Art of Japanese Publishing: A Se\nhttps://www.princeton.edu/event
- s/2026/guided-tour-art-japanese-publishing-8
-URL:https://www.princeton.edu/events/2026/guided-tour-art-japanese-publis
- hing-8
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:d6ca7f5e1553fb99672ab06fc8fae7c1
-DTSTAMP:20261109T113030Z
-DTSTART:20261124T200000Z
-DTEND:20261124T210000Z
-SUMMARY:McGraw Undergraduate Learning Program - Learning Concierge
-DESCRIPTION:Stop by McGraw's Learning Concierge Desk in the 100-level of 
- Frist Campus Center for all of your learning-related questions and needs
- . Grow with McGraw - even if you're managing your workload effectively\,
-  you always have room for growth to make your learning *efficient* too.\
- nhttps://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-pro
- gram-learning-concierge-21
-URL:https://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-p
- rogram-learning-concierge-21
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:3d76ece1626a8a962965af539d3e96ba
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T000000Z
-DTEND:20261125T010000Z
-SUMMARY:Princeton Salsa Club Classes
-DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
- www.princeton.edu/events/2026/princeton-salsa-club-classes-0
-URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:3a56f33784de550094a8fda366ff120d
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T000000Z
-DTEND:20261125T010000Z
-SUMMARY:LDSSA Institute Class
-DESCRIPTION:The Princeton LDSSA hosts weekly religion classes. All are we
- lcome to come and learn about the Savior Jesus Christ and His gospel.\nh
- ttps://www.princeton.edu/events/2026/ldssa-institute-class-9
-URL:https://www.princeton.edu/events/2026/ldssa-institute-class-9
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:4e8d6f6cd3d53c121581e927f30af637
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T010000Z
-DTEND:20261125T020000Z
-SUMMARY:Princeton Christian Fellowship Bible studies
-DESCRIPTION:Princeton Christian Fellowship small group Bible studies for 
- soph/jr women (MD 103) and senior men/women (MD 104)\nhttps://www.prince
- ton.edu/events/2026/princeton-christian-fellowship-bible-studies-16
-URL:https://www.princeton.edu/events/2026/princeton-christian-fellowship-
- bible-studies-16
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:ea7e5fe7b99ddee2d011da3eb33d43b0
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T200000Z
-DTEND:20261125T210000Z
-SUMMARY:McGraw Undergraduate Learning Program - Learning Concierge
-DESCRIPTION:Stop by McGraw's Learning Concierge Desk in the 100-level of 
- Frist Campus Center for all of your learning-related questions and needs
- . Grow with McGraw - even if you're managing your workload effectively\,
-  you always have room for growth to make your learning *efficient* too.\
- nhttps://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-pro
- gram-learning-concierge-22
-URL:https://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-p
- rogram-learning-concierge-22
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:3fceaa3a43ea5e00f9eacd2b08e8d68d
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T213000Z
-DTEND:20261125T223000Z
-SUMMARY:InterVarsity Small Group
-DESCRIPTION:Boba Chats is a safe space to explore faith in Jesus no matte
- r your faith background. We will be studying through 1 John!\nhttps://ww
- w.princeton.edu/events/2026/intervarsity-small-group-8
-URL:https://www.princeton.edu/events/2026/intervarsity-small-group-8
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:53f7fd45f06b4ccc7d30b98e1b6cb988
-DTSTAMP:20261109T113030Z
-DTSTART:20261125T220000Z
-DTEND:20261125T230000Z
-SUMMARY:YDSA Weekly Meeting
-DESCRIPTION:Pull up to a meeting if you're interested in organizing commu
- nity support programs\, spreading socialist ideas\, and building grassro
- ots power to win a better world for the 99%!\nhttps://www.princeton.edu/
- events/2026/ydsa-weekly-meeting-18
-URL:https://www.princeton.edu/events/2026/ydsa-weekly-meeting-18
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b16f431c9b163af3615f55afd4648ee8
-DTSTAMP:20261109T113030Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:University Holiday - Thanksgiving
-DESCRIPTION:https://www.princeton.edu/events/2026/university-holiday-than
- ksgiving
-URL:https://www.princeton.edu/events/2026/university-holiday-thanksgiving
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:4edc37a1f686d0439e97fcb9290fdb86
-DTSTAMP:20261109T113030Z
-DTSTART:20261127T220000Z
-DTEND:20261127T230000Z
-SUMMARY:Competitive Programming Club
-DESCRIPTION:Come do Competitive Programming at Princeton! Improve your co
- ding abilities. Increase your knowledge of algorithms and data structure
- s. Learn problem solving skills.\nhttps://www.princeton.edu/events/2026/
- competitive-programming-club
-URL:https://www.princeton.edu/events/2026/competitive-programming-club
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:4cc9163a6f5618432bfa0619db9b27db
-DTSTAMP:20261109T113030Z
-DTSTART:20261128T210000Z
-DTEND:20261128T220000Z
-SUMMARY:Tango Practica
-DESCRIPTION:Come practice tango skills either basics or advanced in a fri
- endly and informal environment!\nhttps://www.princeton.edu/events/2026/t
- ango-practica-23
-URL:https://www.princeton.edu/events/2026/tango-practica-23
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b236b9b8e6f08a504a8ec9939013bf5b
-DTSTAMP:20261109T113030Z
-DTSTART:20261129T000000Z
-DTEND:20261129T010000Z
-SUMMARY:Magic: The Gathering Club Meeting
-DESCRIPTION:Princeton Magic: The Gathering Club meets every Saturday at 7
- PM in JRR A98 for a night of Commander games\, free draft\, and good com
- pany. Whether you've never touched a Magic card or you've got a stack of
-  decks at home\, there's a place for you at the table — we've got begi
- nner kits with ready-to-play Standard decks and members happy to walk yo
- u through your first game step by step. New this semester\, we're puttin
- g extra focus on welcoming beginners: no experience\, no cards\, and no 
- prior knowledge needed\, just come with curiosity. Come for the free pac
- ks\, stay for the friendly competition and th\nhttps://www.princeton.edu
- /events/2026/magic-gathering-club-meeting-11
-URL:https://www.princeton.edu/events/2026/magic-gathering-club-meeting-11
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:5c57722c9f3bf11f3166c22ea203795a
-DTSTAMP:20261123T094019Z
-DTSTART:20261129T013000Z
-DTEND:20261129T023000Z
-SUMMARY:Liars' Club meeting
-DESCRIPTION:Play social deduction games (Coup\, Secret Hitler\, One Night
-  Ultimate Werewolf\, Avalon\, Blood on the Clocktower). There will be sn
- acks.\nhttps://www.princeton.edu/events/2026/liars-club-meeting-10
-URL:https://www.princeton.edu/events/2026/liars-club-meeting-10
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:bb81bb6d435a9ed69b1d3986ca6ad4cb
-DTSTAMP:20261123T094019Z
-DTSTART:20261129T160000Z
-DTEND:20261129T170000Z
-SUMMARY:Sunday Worship Service
-LOCATION:Chapel
-DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
- d by the dean of religious life and of the chapel\, that draws students\
- , faculty\, staff\, and community members together to hear God’s word\
- , sing praises\, and pray for the University and the world. For those un
- able to attend in person\, this service will be live streamed on the ORL
-  YouTube page available through this link(Link is external) (https://www
- .youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.e
- du/events/sunday-worship-service-42
-URL:https://chapel.princeton.edu/events/sunday-worship-service-42
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:4015b8a13cd007dfa713be160fc8d415
-DTSTAMP:20261109T113030Z
-DTSTART:20261129T160000Z
-DTEND:20261129T170000Z
-SUMMARY:Worship Service in the University Chapel
-DESCRIPTION:An ecumenical Worship Service that draws students\, faculty\,
-  staff\, and community members together to hear God's word\, sing praise
- s\, and pray for the University and the world.\nhttps://www.princeton.ed
- u/events/2026/worship-service-university-chapel-12
-URL:https://www.princeton.edu/events/2026/worship-service-university-chap
- el-12
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:616d1ddccb7bdf575999e375fee84cec
-DTSTAMP:20261109T113030Z
-DTSTART:20261129T190000Z
-DTEND:20261129T200000Z
-SUMMARY:Silent Book Club
-DESCRIPTION:Join this low-pressure reading community where members bring 
- their own books to read together in quiet companionship. Registration is
-  not required but you are welcome to register if you want to receive a r
- eminder. Join us at our other programs related to Princeton's 2026 Pre-R
- ead. See the full events list here.\nhttps://www.princeton.edu/events/20
- 26/silent-book-club-1
-URL:https://www.princeton.edu/events/2026/silent-book-club-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b7db7aaf4a028df02e1153ac241e0478
-DTSTAMP:20261109T113030Z
-DTSTART:20261129T210000Z
-DTEND:20261129T220000Z
-SUMMARY:Men's Ice Hockey vs Quinnipiac
-DESCRIPTION:Men's Ice Hockey vs Quinnipiac\nhttps://www.princeton.edu/eve
- nts/2026/mens-ice-hockey-vs-quinnipiac
-URL:https://www.princeton.edu/events/2026/mens-ice-hockey-vs-quinnipiac
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:c4f00475b8457a77640b3c4f2637d68a
 DTSTAMP:20261116T094017Z
 DTSTART:20261130T120000Z
@@ -485,14 +49,16 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:0c9c9595aec8df9a495068f13bd8dca5
+UID:ccbcca48d309007a0314fe76e4356ae5
 DTSTAMP:20261109T113030Z
 DTSTART:20261130T213000Z
 DTEND:20261130T223000Z
-SUMMARY:Juliana Spahr Lecture
-DESCRIPTION:Political Poetry’s Conundrums\nhttps://www.princeton.edu/ev
- ents/2026/juliana-spahr-lecture
-URL:https://www.princeton.edu/events/2026/juliana-spahr-lecture
+SUMMARY:Civic Leadership Council (Pace) Weekly Meeting
+DESCRIPTION:Weekly meeting for the Civic Leadership Council (Pace Center)
+ \nhttps://www.princeton.edu/events/2026/civic-leadership-council-pace-we
+ ekly-meeting-11
+URL:https://www.princeton.edu/events/2026/civic-leadership-council-pace-w
+ eekly-meeting-11
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -522,16 +88,38 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:ccbcca48d309007a0314fe76e4356ae5
+UID:0c9c9595aec8df9a495068f13bd8dca5
 DTSTAMP:20261109T113030Z
 DTSTART:20261130T213000Z
 DTEND:20261130T223000Z
-SUMMARY:Civic Leadership Council (Pace) Weekly Meeting
-DESCRIPTION:Weekly meeting for the Civic Leadership Council (Pace Center)
- \nhttps://www.princeton.edu/events/2026/civic-leadership-council-pace-we
- ekly-meeting-11
-URL:https://www.princeton.edu/events/2026/civic-leadership-council-pace-w
- eekly-meeting-11
+SUMMARY:Juliana Spahr Lecture
+DESCRIPTION:Political Poetry’s Conundrums\nhttps://www.princeton.edu/ev
+ ents/2026/juliana-spahr-lecture
+URL:https://www.princeton.edu/events/2026/juliana-spahr-lecture
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:27a39e0b51f968b53690cd699d98704a
+DTSTAMP:20261130T094020Z
+DTSTART:20261130T220000Z
+DTEND:20261130T230000Z
+SUMMARY:Academic Publishing Today: A Conversation with Princeton Universi
+ ty Press
+DESCRIPTION:What makes a Princeton University Press book? What kinds of i
+ deas and scholarship does PUP bring into the world? How does an academic
+  press balance intellectual contributions with commercial interests? Wha
+ t does the future of scholarly publishing look like in the age of AI? Jo
+ in the Student Friends of Princeton University Library for a conversatio
+ n with Christie Henry\, Director of Princeton University Press\, and Jes
+ s Massabrook\, Assistant Creative Director. We'll explore the Press's mi
+ ssion and intellectual identity\, the process of acquiring and shaping m
+ anuscripts\, and the changing future of \nhttps://www.princeton.edu/even
+ ts/2026/academic-publishing-today-conversation-princeton-university-pres
+ s
+URL:https://www.princeton.edu/events/2026/academic-publishing-today-conve
+ rsation-princeton-university-press
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -753,19 +341,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:7a3a12c9cd0535862cc4cef4fb54dfa9
-DTSTAMP:20261109T113030Z
-DTSTART:20261202T000000Z
-DTEND:20261202T010000Z
-SUMMARY:Princeton Salsa Club Classes
-DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
- www.princeton.edu/events/2026/princeton-salsa-club-classes-1
-URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:8ca8ab157a3cfe1fb62a355b17c7684e
 DTSTAMP:20261109T113030Z
 DTSTART:20261202T000000Z
@@ -780,16 +355,14 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:011cc8bd41c2466f4c30c50b4aa3a84e
+UID:7a3a12c9cd0535862cc4cef4fb54dfa9
 DTSTAMP:20261109T113030Z
-DTSTART:20261202T010000Z
-DTEND:20261202T020000Z
-SUMMARY:Princeton Christian Fellowship Bible studies
-DESCRIPTION:Princeton Christian Fellowship small group Bible studies for 
- soph/jr women (MD 103) and senior men/women (MD 104)\nhttps://www.prince
- ton.edu/events/2026/princeton-christian-fellowship-bible-studies-17
-URL:https://www.princeton.edu/events/2026/princeton-christian-fellowship-
- bible-studies-17
+DTSTART:20261202T000000Z
+DTEND:20261202T010000Z
+SUMMARY:Princeton Salsa Club Classes
+DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
+ www.princeton.edu/events/2026/princeton-salsa-club-classes-1
+URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -814,6 +387,21 @@ DESCRIPTION:Princeton University faculty composer Dmitri Tymoczko’s new
  t
 URL:https://www.princeton.edu/events/2026/dmitri-tymoczko-5x5-max-vinetz-
  felt-felt-felt-felt
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:011cc8bd41c2466f4c30c50b4aa3a84e
+DTSTAMP:20261109T113030Z
+DTSTART:20261202T010000Z
+DTEND:20261202T020000Z
+SUMMARY:Princeton Christian Fellowship Bible studies
+DESCRIPTION:Princeton Christian Fellowship small group Bible studies for 
+ soph/jr women (MD 103) and senior men/women (MD 104)\nhttps://www.prince
+ ton.edu/events/2026/princeton-christian-fellowship-bible-studies-17
+URL:https://www.princeton.edu/events/2026/princeton-christian-fellowship-
+ bible-studies-17
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -882,6 +470,25 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:bed1d1fa6f3a44f5f8b72998ec3f8589
+DTSTAMP:20261116T094017Z
+DTSTART:20261202T170000Z
+DTEND:20261202T180000Z
+SUMMARY:Wednesday Seminar Series\, Mossavar-Rahmani Center for Iran & Per
+ sian Gulf Studies
+DESCRIPTION:The Mossavar-Rahmini Center for Iran and Persian Gulf Studies
+  invites a scholar to speak on their area of study. Topics relate to Ira
+ n and the Persian Gulf area while employing an interdisciplinary lens. T
+ o view the details of upcoming seminar topics\, please visit iran.prince
+ ton.edu/events.\nhttps://www.princeton.edu/events/2026/wednesday-seminar
+ -series-mossavar-rahmani-center-iran-persian-gulf-studies-10
+URL:https://www.princeton.edu/events/2026/wednesday-seminar-series-mossav
+ ar-rahmani-center-iran-persian-gulf-studies-10
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:ab7f03e9320c3b884ae2be03d0ed9f7c
 DTSTAMP:20261116T094017Z
 DTSTART:20261202T170000Z
@@ -899,25 +506,6 @@ DESCRIPTION:Junior students must attend one of these informational meetin
  2026/informational-meetings-theater-music-theater-juniors-0
 URL:https://www.princeton.edu/events/2026/informational-meetings-theater-
  music-theater-juniors-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:bed1d1fa6f3a44f5f8b72998ec3f8589
-DTSTAMP:20261116T094017Z
-DTSTART:20261202T170000Z
-DTEND:20261202T180000Z
-SUMMARY:Wednesday Seminar Series\, Mossavar-Rahmani Center for Iran & Per
- sian Gulf Studies
-DESCRIPTION:The Mossavar-Rahmini Center for Iran and Persian Gulf Studies
-  invites a scholar to speak on their area of study. Topics relate to Ira
- n and the Persian Gulf area while employing an interdisciplinary lens. T
- o view the details of upcoming seminar topics\, please visit iran.prince
- ton.edu/events.\nhttps://www.princeton.edu/events/2026/wednesday-seminar
- -series-mossavar-rahmani-center-iran-persian-gulf-studies-10
-URL:https://www.princeton.edu/events/2026/wednesday-seminar-series-mossav
- ar-rahmani-center-iran-persian-gulf-studies-10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -943,19 +531,23 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:6e4269b9c8fad8f2f643ddc3ff132867
+UID:aba7e827c2e2d4d772c10c8f109cd304
 DTSTAMP:20261116T094017Z
 DTSTART:20261202T200000Z
 DTEND:20261202T210000Z
-SUMMARY:McGraw Undergraduate Learning Program - Learning Concierge
-DESCRIPTION:Stop by McGraw's Learning Concierge Desk in the 100-level of 
- Frist Campus Center for all of your learning-related questions and needs
- . Grow with McGraw - even if you're managing your workload effectively\,
-  you always have room for growth to make your learning *efficient* too.\
- nhttps://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-pro
- gram-learning-concierge-24
-URL:https://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-p
- rogram-learning-concierge-24
+SUMMARY:Responsible AI: Crafting a Research Dataset
+DESCRIPTION:We'll cover assembling gathered materials and structured data
+  into an actual research dataset or database\, building a small end-to-e
+ nd pipeline you could rerun from scratch\, and working iteratively from 
+ a simple version to a more complete one rather than trying to get everyt
+ hing right in a single pass. We'll also return to the habits of manual r
+ eview and code review\, and to the harder judgment calls: recognizing wh
+ en an AI-assisted approach has gotten away from you. Participants will c
+ ome away with a reusable\, end-to-end dataset-building workflow they can
+  apply directly to their own research m\nhttps://www.princeton.edu/event
+ s/2026/responsible-ai-crafting-research-dataset
+URL:https://www.princeton.edu/events/2026/responsible-ai-crafting-researc
+ h-dataset
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -976,23 +568,63 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:aba7e827c2e2d4d772c10c8f109cd304
+UID:6e4269b9c8fad8f2f643ddc3ff132867
 DTSTAMP:20261116T094017Z
 DTSTART:20261202T200000Z
 DTEND:20261202T210000Z
-SUMMARY:Responsible AI: Crafting a Research Dataset
-DESCRIPTION:We'll cover assembling gathered materials and structured data
-  into an actual research dataset or database\, building a small end-to-e
- nd pipeline you could rerun from scratch\, and working iteratively from 
- a simple version to a more complete one rather than trying to get everyt
- hing right in a single pass. We'll also return to the habits of manual r
- eview and code review\, and to the harder judgment calls: recognizing wh
- en an AI-assisted approach has gotten away from you. Participants will c
- ome away with a reusable\, end-to-end dataset-building workflow they can
-  apply directly to their own research m\nhttps://www.princeton.edu/event
- s/2026/responsible-ai-crafting-research-dataset
-URL:https://www.princeton.edu/events/2026/responsible-ai-crafting-researc
- h-dataset
+SUMMARY:McGraw Undergraduate Learning Program - Learning Concierge
+DESCRIPTION:Stop by McGraw's Learning Concierge Desk in the 100-level of 
+ Frist Campus Center for all of your learning-related questions and needs
+ . Grow with McGraw - even if you're managing your workload effectively\,
+  you always have room for growth to make your learning *efficient* too.\
+ nhttps://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-pro
+ gram-learning-concierge-24
+URL:https://www.princeton.edu/events/2026/mcgraw-undergraduate-learning-p
+ rogram-learning-concierge-24
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:4b6cc027f4fe8c595452f585fd995b74
+DTSTAMP:20261130T094020Z
+DTSTART:20261202T200000Z
+DTEND:20261202T210000Z
+SUMMARY:Fall 2026 End of Semester Showings in Dance
+DESCRIPTION:End of semester showings of dance works and new student chore
+ ography created during fall dance courses\, including showings from cour
+ ses in contemporary dance\, ballet\, and dance practices of the African 
+ Diaspora.Event ScheduleDecember 2 at 3-4:20 PM in Ellie’s Dance Studio
+ \, Lewis Arts complex — Princeton Arts Fellow Niall Jones and students
+  in “Dancing: Encounters\, Collisions & Ecstasies” invite Princeton 
+ students\, faculty and staff to join them for an open dance/rave space w
+ ith a guest DJ. Come and go at any time.December 3 at 3:15 PM in Murphy 
+ Dance Studio\, Lewis Arts complex — “Introduction \nhttps://www.prin
+ ceton.edu/events/2026/fall-2026-end-semester-showings-dance
+URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
+ -dance
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:ae5d168e2d9613ee5825671d9d8f067d
+DTSTAMP:20261130T094020Z
+DTSTART:20261202T200000Z
+DTEND:20261202T210000Z
+SUMMARY:“Acting through Song” Final Showing
+DESCRIPTION:Join the students from the fall course\, “Acting through So
+ ng” for a concert-style\, end-of-semester celebration of a broad range
+  of musical theater selections. This Theater and Music Theater course in
+ vestigates how acting techniques and essential character choices bring s
+ ongs to life.Course taught by Senior Lecturer in Theater Elena Araoz wit
+ h accompaniment by Vince di Mura\, the Lewis Center’s Resident Music D
+ irector and Composer.Student PerformersHanniver Acosta ’28Daniella De 
+ La Fe ’29Maya Doron-Repa ’27Isabella Jolicoeur ’29Abhijna Kavasser
+ i ’28Kevin Edouard ’27Steinunn Liorsdóttir ’29Lumina\nhttps://www
+ .princeton.edu/events/2026/acting-through-song-final-showing
+URL:https://www.princeton.edu/events/2026/acting-through-song-final-showi
+ ng
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1054,30 +686,20 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:c450d23c08ef55edee04acba1ef8eec8
-DTSTAMP:20261116T094017Z
+UID:18ed56f6b16920580e1c88b07cfb85c7
+DTSTAMP:20261130T094020Z
 DTSTART:20261202T220000Z
-DTEND:20261202T230000Z
-SUMMARY:YDSA Weekly Meeting
-DESCRIPTION:Pull up to a meeting if you're interested in organizing commu
- nity support programs\, spreading socialist ideas\, and building grassro
- ots power to win a better world for the 99%!\nhttps://www.princeton.edu/
- events/2026/ydsa-weekly-meeting-19
-URL:https://www.princeton.edu/events/2026/ydsa-weekly-meeting-19
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:d5c51b409cd95566f8ad25101ec32e00
-DTSTAMP:20261116T094017Z
-DTSTART:20261202T220000Z
-DTEND:20261202T230000Z
-SUMMARY:MLP: Legacy of Light: The Ahlul Bayt Annual Lecture
-DESCRIPTION:MLP: Legacy of Light: The Ahlul Bayt Annual Lecture\nhttps://
- www.princeton.edu/events/2026/mlp-legacy-light-ahlul-bayt-annual-lecture
-URL:https://www.princeton.edu/events/2026/mlp-legacy-light-ahlul-bayt-ann
- ual-lecture
+DTEND:20261203T000000Z
+SUMMARY:Pathways into Immigration Work
+LOCATION:McCosh 10
+DESCRIPTION:Princeton Students for Immigrant Empowerment (PSIE) is a Pace
+  Center student organization that partners with LALDEF and local nonprof
+ its to support immigrant communities in the Princeton area. This panel i
+ ntroduces students to career opportunities in immigration law\, public p
+ olicy\, nonprofit advocacy and\nhttps://careerdevelopment.princeton.edu/
+ events/pathways-immigration-work
+URL:https://careerdevelopment.princeton.edu/events/pathways-immigration-w
+ ork
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1101,6 +723,35 @@ DESCRIPTION:150 Years of Princeton Paleontology brings real fossils from
  inceton-paleontology
 URL:https://www.princeton.edu/events/2026/cretaceous-world-egg-mountain-1
  50-years-princeton-paleontology
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:d5c51b409cd95566f8ad25101ec32e00
+DTSTAMP:20261116T094017Z
+DTSTART:20261202T220000Z
+DTEND:20261202T230000Z
+SUMMARY:MLP: Legacy of Light: The Ahlul Bayt Annual Lecture
+DESCRIPTION:MLP: Legacy of Light: The Ahlul Bayt Annual Lecture\nhttps://
+ www.princeton.edu/events/2026/mlp-legacy-light-ahlul-bayt-annual-lecture
+URL:https://www.princeton.edu/events/2026/mlp-legacy-light-ahlul-bayt-ann
+ ual-lecture
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:c450d23c08ef55edee04acba1ef8eec8
+DTSTAMP:20261116T094017Z
+DTSTART:20261202T220000Z
+DTEND:20261202T230000Z
+SUMMARY:YDSA Weekly Meeting
+DESCRIPTION:Pull up to a meeting if you're interested in organizing commu
+ nity support programs\, spreading socialist ideas\, and building grassro
+ ots power to win a better world for the 99%!\nhttps://www.princeton.edu/
+ events/2026/ydsa-weekly-meeting-19
+URL:https://www.princeton.edu/events/2026/ydsa-weekly-meeting-19
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1306,36 +957,47 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:4f4ec61fa121a18b12d7be5a312586cb
-DTSTAMP:20261123T094019Z
+UID:8ae5a100b0ba5bff36d05e6ac91a0976
+DTSTAMP:20261130T094020Z
+DTSTART:20261203T182000Z
+DTEND:20261203T192000Z
+SUMMARY:ENV 221: AI for Global Good: Evaluating AI tools to address the U
+ N Sustainable Development Goals
+DESCRIPTION:At this project showcase for ENV221: AI for Global Good\, stu
+ dent teams will showcase AI projects tackling real-world environmental a
+ nd societal problems. Student groups in ENV 221 developed AI prototypes 
+ to address pressing environmental and societal challenges for community 
+ partners—The Watershed Institute\, New York Botanical Garden\, New Jer
+ sey Future\, The Food Bank of South Jersey\, and The Camden Dream Center
+ . The projects explore a range of applications from creating interactive
+  garden tours to improving food distribution logistics and developing no
+ vel aptitude tests. At the showcase\, stude\nhttps://www.princeton.edu/e
+ vents/2026/env-221-ai-global-good-evaluating-ai-tools-address-un-sustain
+ able-development-goals
+URL:https://www.princeton.edu/events/2026/env-221-ai-global-good-evaluati
+ ng-ai-tools-address-un-sustainable-development-goals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:5f7eeca05c97a6bfce25da6fb91691d2
+DTSTAMP:20261130T094020Z
 DTSTART:20261203T201500Z
 DTEND:20261203T211500Z
 SUMMARY:Fall 2026 End of Semester Showings in Dance
 DESCRIPTION:End of semester showings of dance works and new student chore
  ography created during fall dance courses\, including showings from cour
  ses in contemporary dance\, ballet\, and dance practices of the African 
- Diaspora.Event ScheduleDecember 3 at 3:15 PM in Murphy Dance Studio\, Le
- wis Arts complex — “Introduction to Ballet” with Tina FehlandtDece
- mber 4 at 11 AM in Ellie’s Dance Studio\, Lewis Arts complex — “Pr
- inceton Dance Festival: Choreography and Performance” with Silas Riene
- r and Aynsley VanderbrouckeDecember 9 at 3 PM in Hearst Dance Theater\, 
- Lewis Arts complex — “The American Experience and Dance\nhttps://www
- .princeton.edu/events/2026/fall-2026-end-semester-showings-dance
+ Diaspora.Event ScheduleDecember 2 at 3-4:20 PM in Ellie’s Dance Studio
+ \, Lewis Arts complex — Princeton Arts Fellow Niall Jones and students
+  in “Dancing: Encounters\, Collisions & Ecstasies” invite Princeton 
+ students\, faculty and staff to join them for an open dance/rave space w
+ ith a guest DJ. Come and go at any time.December 3 at 3:15 PM in Murphy 
+ Dance Studio\, Lewis Arts complex — “Introduction \nhttps://www.prin
+ ceton.edu/events/2026/fall-2026-end-semester-showings-dance-0
 URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
- -dance
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:7e50b6934f51bc0a226d47edda33ecae
-DTSTAMP:20261116T094017Z
-DTSTART:20261203T210000Z
-DTEND:20261203T220000Z
-SUMMARY:M/W Squash vs F&M
-DESCRIPTION:M/W Squash vs F&M\nhttps://www.princeton.edu/events/2026/mw-s
- quash-vs-fm
-URL:https://www.princeton.edu/events/2026/mw-squash-vs-fm
+ -dance-0
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1360,6 +1022,40 @@ DESCRIPTION:Molly Guptill Manning returns to the Friends on Thursday\, De
  g
 URL:https://www.princeton.edu/events/2026/friends-pul-small-talk-libraria
  ns-war-molly-guptill-manning
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:7e50b6934f51bc0a226d47edda33ecae
+DTSTAMP:20261116T094017Z
+DTSTART:20261203T210000Z
+DTEND:20261203T220000Z
+SUMMARY:M/W Squash vs F&M
+DESCRIPTION:M/W Squash vs F&M\nhttps://www.princeton.edu/events/2026/mw-s
+ quash-vs-fm
+URL:https://www.princeton.edu/events/2026/mw-squash-vs-fm
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:079067cae8b83dbdd8f36dedb26f34b9
+DTSTAMP:20261116T094017Z
+DTSTART:20261203T213000Z
+DTEND:20261203T223000Z
+SUMMARY:Common or Garden Cosmopolitics
+DESCRIPTION:This talk draws on work in progress on the burgeoning theme-p
+ ark-like gardens\, parks\, and public spaces in contemporary India whose
+  figuration of what we call “nature” returns us to basic questions a
+ bout what such figuration can mean and do. At these sites\, a range of p
+ ost-Enlightenment and post-Romantic ideas\, including global discourses 
+ of ecology or environmentalism\, encounter other vernacular logics of pr
+ esenting and representing nature. Engaging Lorraine Daston’s insights 
+ into nature’s recalcitrant links with morality\, I describe how\, in s
+ uch spaces\, logics of cosmic efficacy and social o\nhttps://www.princet
+ on.edu/events/2026/common-or-garden-cosmopolitics
+URL:https://www.princeton.edu/events/2026/common-or-garden-cosmopolitics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1400,27 +1096,6 @@ DESCRIPTION:Lives Well Lived is a conference organized by Peter Singer\,
  spects of what it is to live well.\nhttps://www.princeton.edu/events/202
  6/lives-well-lived
 URL:https://www.princeton.edu/events/2026/lives-well-lived
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:079067cae8b83dbdd8f36dedb26f34b9
-DTSTAMP:20261116T094017Z
-DTSTART:20261203T213000Z
-DTEND:20261203T223000Z
-SUMMARY:Common or Garden Cosmopolitics
-DESCRIPTION:This talk draws on work in progress on the burgeoning theme-p
- ark-like gardens\, parks\, and public spaces in contemporary India whose
-  figuration of what we call “nature” returns us to basic questions a
- bout what such figuration can mean and do. At these sites\, a range of p
- ost-Enlightenment and post-Romantic ideas\, including global discourses 
- of ecology or environmentalism\, encounter other vernacular logics of pr
- esenting and representing nature. Engaging Lorraine Daston’s insights 
- into nature’s recalcitrant links with morality\, I describe how\, in s
- uch spaces\, logics of cosmic efficacy and social o\nhttps://www.princet
- on.edu/events/2026/common-or-garden-cosmopolitics
-URL:https://www.princeton.edu/events/2026/common-or-garden-cosmopolitics
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1568,23 +1243,23 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:13455cc39ca71130fda4adbc5c506474
-DTSTAMP:20261123T094019Z
+UID:07d9084028f4b9f6b4a559e01ba7f4c7
+DTSTAMP:20261130T094020Z
 DTSTART:20261204T160000Z
 DTEND:20261204T170000Z
 SUMMARY:Fall 2026 End of Semester Showings in Dance
 DESCRIPTION:End of semester showings of dance works and new student chore
  ography created during fall dance courses\, including showings from cour
  ses in contemporary dance\, ballet\, and dance practices of the African 
- Diaspora.Event ScheduleDecember 3 at 3:15 PM in Murphy Dance Studio\, Le
- wis Arts complex — “Introduction to Ballet” with Tina FehlandtDece
- mber 4 at 11 AM in Ellie’s Dance Studio\, Lewis Arts complex — “Pr
- inceton Dance Festival: Choreography and Performance” with Silas Riene
- r and Aynsley VanderbrouckeDecember 9 at 3 PM in Hearst Dance Theater\, 
- Lewis Arts complex — “The American Experience and Dance\nhttps://www
- .princeton.edu/events/2026/fall-2026-end-semester-showings-dance-0
+ Diaspora.Event ScheduleDecember 2 at 3-4:20 PM in Ellie’s Dance Studio
+ \, Lewis Arts complex — Princeton Arts Fellow Niall Jones and students
+  in “Dancing: Encounters\, Collisions & Ecstasies” invite Princeton 
+ students\, faculty and staff to join them for an open dance/rave space w
+ ith a guest DJ. Come and go at any time.December 3 at 3:15 PM in Murphy 
+ Dance Studio\, Lewis Arts complex — “Introduction \nhttps://www.prin
+ ceton.edu/events/2026/fall-2026-end-semester-showings-dance-1
 URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
- -dance-0
+ -dance-1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1665,19 +1340,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:e264f82023aa56ee5e8b2fec4a0c0aaf
-DTSTAMP:20261116T094017Z
-DTSTART:20261204T230000Z
-DTEND:20261205T000000Z
-SUMMARY:MLP - Night of Qira'at
-DESCRIPTION:MLP Night of Qira'at\nhttps://www.princeton.edu/events/2026/m
- lp-night-qiraat
-URL:https://www.princeton.edu/events/2026/mlp-night-qiraat
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:210cb164cabede6be41ba3a396068f42
 DTSTAMP:20261116T094017Z
 DTSTART:20261204T230000Z
@@ -1686,6 +1348,19 @@ SUMMARY:Men's Squash vs Western
 DESCRIPTION:Men's Squash vs Western\nhttps://www.princeton.edu/events/202
  6/mens-squash-vs-western
 URL:https://www.princeton.edu/events/2026/mens-squash-vs-western
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e264f82023aa56ee5e8b2fec4a0c0aaf
+DTSTAMP:20261116T094017Z
+DTSTART:20261204T230000Z
+DTEND:20261205T000000Z
+SUMMARY:MLP - Night of Qira'at
+DESCRIPTION:MLP Night of Qira'at\nhttps://www.princeton.edu/events/2026/m
+ lp-night-qiraat
+URL:https://www.princeton.edu/events/2026/mlp-night-qiraat
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1781,22 +1456,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:18bf89ed427ef1200586c2caf18f77a0
-DTSTAMP:20261116T094017Z
-DTSTART:20261205T180000Z
-DTEND:20261205T190000Z
-SUMMARY:Holiday Lecture
-DESCRIPTION:The lectures highlight science in an engaging and fun forum f
- or children age 7 and up. This event\, which is free and open to the pub
- lic\, brings science to the community through experiments\, audience par
- ticipation\, and highlights from current research.\nhttps://www.princeto
- n.edu/events/2026/holiday-lecture-0
-URL:https://www.princeton.edu/events/2026/holiday-lecture-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:6e22bd27e2474064c09aec4d14971eec
 DTSTAMP:20261116T094017Z
 DTSTART:20261205T180000Z
@@ -1814,6 +1473,36 @@ DESCRIPTION:A 45-minute guided tour of the latest exhibition in the Milbe
  s/2026/guided-tour-art-japanese-publishing-9
 URL:https://www.princeton.edu/events/2026/guided-tour-art-japanese-publis
  hing-9
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:18bf89ed427ef1200586c2caf18f77a0
+DTSTAMP:20261116T094017Z
+DTSTART:20261205T180000Z
+DTEND:20261205T190000Z
+SUMMARY:Holiday Lecture
+DESCRIPTION:The lectures highlight science in an engaging and fun forum f
+ or children age 7 and up. This event\, which is free and open to the pub
+ lic\, brings science to the community through experiments\, audience par
+ ticipation\, and highlights from current research.\nhttps://www.princeto
+ n.edu/events/2026/holiday-lecture-0
+URL:https://www.princeton.edu/events/2026/holiday-lecture-0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e2daabf6d3278442b58445a027bfb2ac
+DTSTAMP:20261116T094017Z
+DTSTART:20261205T190000Z
+DTEND:20261205T200000Z
+SUMMARY:Baha'i Devotional Gathering
+DESCRIPTION:Devotional focusing on unity and including readings from many
+  faiths.\nhttps://www.princeton.edu/events/2026/bahai-devotional-gatheri
+ ng-3
+URL:https://www.princeton.edu/events/2026/bahai-devotional-gathering-3
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1838,20 +1527,6 @@ DESCRIPTION:Theater program alum Lileana Blain-Cruz '06\, an Obie Award-w
  z-06
 URL:https://www.princeton.edu/events/2026/black-theater-initiative-direct
  ing-workshop-lileana-blain-cruz-06
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:e2daabf6d3278442b58445a027bfb2ac
-DTSTAMP:20261116T094017Z
-DTSTART:20261205T190000Z
-DTEND:20261205T200000Z
-SUMMARY:Baha'i Devotional Gathering
-DESCRIPTION:Devotional focusing on unity and including readings from many
-  faiths.\nhttps://www.princeton.edu/events/2026/bahai-devotional-gatheri
- ng-3
-URL:https://www.princeton.edu/events/2026/bahai-devotional-gathering-3
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1928,6 +1603,19 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:50eb9bacd7d3e2385804a1c127a593cd
+DTSTAMP:20261116T094017Z
+DTSTART:20261206T000000Z
+DTEND:20261206T010000Z
+SUMMARY:Men's Ice Hockey vs St. Lawrence
+DESCRIPTION:Men's Ice Hockey vs St. Lawrence\nhttps://www.princeton.edu/e
+ vents/2026/mens-ice-hockey-vs-st-lawrence
+URL:https://www.princeton.edu/events/2026/mens-ice-hockey-vs-st-lawrence
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:fb65c91ad9f9597bf8efe0490e30a58d
 DTSTAMP:20261116T094017Z
 DTSTART:20261206T000000Z
@@ -1944,19 +1632,6 @@ DESCRIPTION:Princeton Magic: The Gathering Club meets every Saturday at 7
  ks\, stay for the friendly competition and th\nhttps://www.princeton.edu
  /events/2026/magic-gathering-club-meeting-12
 URL:https://www.princeton.edu/events/2026/magic-gathering-club-meeting-12
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:50eb9bacd7d3e2385804a1c127a593cd
-DTSTAMP:20261116T094017Z
-DTSTART:20261206T000000Z
-DTEND:20261206T010000Z
-SUMMARY:Men's Ice Hockey vs St. Lawrence
-DESCRIPTION:Men's Ice Hockey vs St. Lawrence\nhttps://www.princeton.edu/e
- vents/2026/mens-ice-hockey-vs-st-lawrence
-URL:https://www.princeton.edu/events/2026/mens-ice-hockey-vs-st-lawrence
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2055,24 +1730,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:9b36b2d7e324ed1717fe17829694a9d5
-DTSTAMP:20261123T094019Z
-DTSTART:20261206T180000Z
-DTEND:20261206T190000Z
-SUMMARY:Major Matchmaking and Melt
-DESCRIPTION:Come engage in a series of hands-on “matchmaking” activit
- ies that connect YOUR interests to unexpected majors and careers. High s
- chool students will have the opportunity to ask current college students
-  questions about their experiences\, learn about different academic and 
- professional pathways\, and consider practical questions about choosing 
- a major and career.\nhttps://www.princeton.edu/events/2026/major-matchma
- king-and-melt
-URL:https://www.princeton.edu/events/2026/major-matchmaking-and-melt
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:c20ffd8f1b41a03d3408e273afe7b2e7
 DTSTAMP:20261116T094017Z
 DTSTART:20261206T180000Z
@@ -2090,6 +1747,24 @@ DESCRIPTION:A 45-minute guided tour of the latest exhibition in the Milbe
  s/2026/guided-tour-art-japanese-publishing-10
 URL:https://www.princeton.edu/events/2026/guided-tour-art-japanese-publis
  hing-10
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:9b36b2d7e324ed1717fe17829694a9d5
+DTSTAMP:20261123T094019Z
+DTSTART:20261206T180000Z
+DTEND:20261206T190000Z
+SUMMARY:Major Matchmaking and Melt
+DESCRIPTION:Come engage in a series of hands-on “matchmaking” activit
+ ies that connect YOUR interests to unexpected majors and careers. High s
+ chool students will have the opportunity to ask current college students
+  questions about their experiences\, learn about different academic and 
+ professional pathways\, and consider practical questions about choosing 
+ a major and career.\nhttps://www.princeton.edu/events/2026/major-matchma
+ king-and-melt
+URL:https://www.princeton.edu/events/2026/major-matchmaking-and-melt
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2178,6 +1853,24 @@ DESCRIPTION:Generously-funded\, summer internships in various industries
  /events/international-internship-program-iip-application-deadline
 URL:https://careerdevelopment.princeton.edu/events/international-internsh
  ip-program-iip-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:aa90c30dbfabe69d8bac965fed53c247
+DTSTAMP:20261130T094020Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026 Move Through Your Stress
+LOCATION:Class of 1986 Fitness and Wellness Center
+DESCRIPTION:[Stress Less Week]\nThese classes are part of Stress Less Wee
+ k (https://campusrec.princeton.edu/things-do/events/stress-less-week) En
+ gaging in physical activity can be a healthy way to de-stress and work t
+ hrough anxiety. Check out our group fitness offerings for a fun way to u
+ nwind!\nAudience: Graduate Students\nhttps://campusrec.princeton.edu/eve
+ nts/2026-move-through-your-stress
+URL:https://campusrec.princeton.edu/events/2026-move-through-your-stress
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2330,6 +2023,38 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:5b77d12140a82c58d9b8a673ccc13f3b
+DTSTAMP:20261130T094020Z
+DTSTART:20261208T140000Z
+DTEND:20261209T020000Z
+SUMMARY:Take-it-Easy Tuesday
+LOCATION:Huo Coffee Club & Frist
+DESCRIPTION:[Stress Less Week]\n**Face Masks & Hot Drinks** **Location: C
+ offee Club at Campus Club** Pick up a face mask\, chapstick\, and a Coff
+ ee Club voucher that can be redeemed through 6pm on Friday\, 12/11. Give
+  yourself a little extra treat\, courtesy of USG! Supplies are limited! 
+ **Game Night…**\nhttps://campusrec.princeton.edu/events/take-it-easy-t
+ uesday
+URL:https://campusrec.princeton.edu/events/take-it-easy-tuesday
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:acd8224e326c4ec4cbf6da30f8f1c5fa
+DTSTAMP:20261116T094017Z
+DTSTART:20261208T150000Z
+DTEND:20261208T160000Z
+SUMMARY:Princeton Reading Period Championship
+DESCRIPTION:Princeton Reading Period Championship\nhttps://www.princeton.
+ edu/events/2026/princeton-reading-period-championship
+URL:https://www.princeton.edu/events/2026/princeton-reading-period-champi
+ onship
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:c938b95cd7cd8c53693f7d42d2794ad3
 DTSTAMP:20261123T094019Z
 DTSTART:20261208T150000Z
@@ -2349,20 +2074,6 @@ DESCRIPTION:Join Jessica Del Vecchio\, Senior Associate Director\, Teachi
  ows-environmental-institute
 URL:https://www.princeton.edu/events/2026/what-missing-what-if-teaching-n
  ew-gallery-high-meadows-environmental-institute
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:acd8224e326c4ec4cbf6da30f8f1c5fa
-DTSTAMP:20261116T094017Z
-DTSTART:20261208T150000Z
-DTEND:20261208T160000Z
-SUMMARY:Princeton Reading Period Championship
-DESCRIPTION:Princeton Reading Period Championship\nhttps://www.princeton.
- edu/events/2026/princeton-reading-period-championship
-URL:https://www.princeton.edu/events/2026/princeton-reading-period-champi
- onship
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2417,14 +2128,15 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:f249a7e671afdcdffcaa6a6bb12554b7
+UID:491cb81b02953b55547e268fb2ce00a5
 DTSTAMP:20261116T094017Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
-SUMMARY:Princeton Salsa Club Classes
-DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
- www.princeton.edu/events/2026/princeton-salsa-club-classes-2
-URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-2
+SUMMARY:Men's Basketball vs Bryant & Stratton College
+DESCRIPTION:Men's Basketball vs Bryant & Stratton College\nhttps://www.pr
+ inceton.edu/events/2026/mens-basketball-vs-bryant-stratton-college
+URL:https://www.princeton.edu/events/2026/mens-basketball-vs-bryant-strat
+ ton-college
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2444,15 +2156,14 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:491cb81b02953b55547e268fb2ce00a5
+UID:f249a7e671afdcdffcaa6a6bb12554b7
 DTSTAMP:20261116T094017Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
-SUMMARY:Men's Basketball vs Bryant & Stratton College
-DESCRIPTION:Men's Basketball vs Bryant & Stratton College\nhttps://www.pr
- inceton.edu/events/2026/mens-basketball-vs-bryant-stratton-college
-URL:https://www.princeton.edu/events/2026/mens-basketball-vs-bryant-strat
- ton-college
+SUMMARY:Princeton Salsa Club Classes
+DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
+ www.princeton.edu/events/2026/princeton-salsa-club-classes-2
+URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-2
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2541,25 +2252,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:a2586a1b514f35cab4981b21cd9eb54c
-DTSTAMP:20261123T094019Z
-DTSTART:20261209T180000Z
-DTEND:20261209T190000Z
-SUMMARY:Moby Dick Reading Marathon
-DESCRIPTION:One whale\, many human voices. Celebrate the 175th anniversar
- y of Moby-Dick with the Princeton community. Hear chapters selected and 
- read by students in AMS 337 “Moby-Dick\, American Empire\, and the Oce
- anic Imagery\,” and special guests including Scott Shepherd\, Vivia Fo
- nt\, and Judith Hamera. Wed.\, Dec 9th\, 1-8pm | Briger Hall Atrium | Ma
- ya Lin’s “What is Missing? What If?” exhibition Open to the public
- . Register to read aloud\, or drop in anytime to listen.\nhttps://www.pr
- inceton.edu/events/2026/moby-dick-reading-marathon
-URL:https://www.princeton.edu/events/2026/moby-dick-reading-marathon
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:7c5b3331068cc7baf71cef67f69c96a5
 DTSTAMP:20261123T094019Z
 DTSTART:20261209T183000Z
@@ -2582,23 +2274,19 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:41c67d3abc3ff7475c6bfc11ed314ea0
-DTSTAMP:20261123T094019Z
-DTSTART:20261209T200000Z
+UID:d20f74cfde924baf2dd86cede578cb06
+DTSTAMP:20261130T094020Z
+DTSTART:20261209T190000Z
 DTEND:20261209T210000Z
-SUMMARY:Fall 2026 End of Semester Showings in Dance
-DESCRIPTION:End of semester showings of dance works and new student chore
- ography created during fall dance courses\, including showings from cour
- ses in contemporary dance\, ballet\, and dance practices of the African 
- Diaspora.Event ScheduleDecember 3 at 3:15 PM in Murphy Dance Studio\, Le
- wis Arts complex — “Introduction to Ballet” with Tina FehlandtDece
- mber 4 at 11 AM in Ellie’s Dance Studio\, Lewis Arts complex — “Pr
- inceton Dance Festival: Choreography and Performance” with Silas Riene
- r and Aynsley VanderbrouckeDecember 9 at 3 PM in Hearst Dance Theater\, 
- Lewis Arts complex — “The American Experience and Dance\nhttps://www
- .princeton.edu/events/2026/fall-2026-end-semester-showings-dance-1
-URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
- -dance-1
+SUMMARY:Wellness Wednesday
+LOCATION:Class of 1986 Fitness and Wellness Center Lobby
+DESCRIPTION:[Stress Less Week]\n**Location: Class of 1986 Fitness and Wel
+ lness Center Lobby ****Massage Therapists** Enjoy a 7-minute massage fro
+ m a massage therapist for free! Check in with event staff to get your na
+ me on our walk-in list. **Meet "The Seeing Eye" Dogs** Pet and play with
+  dogs from Puppy PALS (Puppies\nhttps://campusrec.princeton.edu/events/w
+ ellness-wednesday-1
+URL:https://campusrec.princeton.edu/events/wellness-wednesday-1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2614,6 +2302,28 @@ DESCRIPTION:Meet Pace Center staff to learn about all the summer service
  ents/2026/pace-center-summer-internships-drop-8
 URL:https://www.princeton.edu/events/2026/pace-center-summer-internships-
  drop-8
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:bb933d74b24927ba5d5de982a37380ea
+DTSTAMP:20261130T094020Z
+DTSTART:20261209T200000Z
+DTEND:20261209T210000Z
+SUMMARY:Fall 2026 End of Semester Showings in Dance
+DESCRIPTION:End of semester showings of dance works and new student chore
+ ography created during fall dance courses\, including showings from cour
+ ses in contemporary dance\, ballet\, and dance practices of the African 
+ Diaspora.Event ScheduleDecember 2 at 3-4:20 PM in Ellie’s Dance Studio
+ \, Lewis Arts complex — Princeton Arts Fellow Niall Jones and students
+  in “Dancing: Encounters\, Collisions & Ecstasies” invite Princeton 
+ students\, faculty and staff to join them for an open dance/rave space w
+ ith a guest DJ. Come and go at any time.December 3 at 3:15 PM in Murphy 
+ Dance Studio\, Lewis Arts complex — “Introduction \nhttps://www.prin
+ ceton.edu/events/2026/fall-2026-end-semester-showings-dance-2
+URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
+ -dance-2
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2680,19 +2390,27 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:8751cb11d65d5c6f632c6cefbf69c07f
-DTSTAMP:20261123T094019Z
-DTSTART:20261209T230000Z
-DTEND:20261210T000000Z
-SUMMARY:MPP 213: Final Chamber Music Concert
-DESCRIPTION:Princeton students from MPP 213 will perform instrumental cha
- mber music spanning the 18th\, 19th\, 20th\, and 21st centuries\, featur
- ing both canonical and non-canonical works. The program highlights ensem
- ble work developed throughout the course\, culminating in a final perfor
- mance.TicketingFree\, unticketed\nhttps://www.princeton.edu/events/2026/
- mpp-213-final-chamber-music-concert
-URL:https://www.princeton.edu/events/2026/mpp-213-final-chamber-music-con
- cert
+UID:26b7a1ba6aaf592829c5f1b9173d7bdb
+DTSTAMP:20261130T094020Z
+DTSTART:20261209T223000Z
+DTEND:20261209T230000Z
+SUMMARY:Face Rejuvenation Workshop
+DESCRIPTION:[Guided session of gentle facial expressions]\nThe Face Rejuv
+ enation workshop is a guided session of gentle facial exercises\, self-m
+ assage and slow breathing that releases the tension that builds up in th
+ e jaw\, forehead and eyes after long hours of studying. Students can fol
+ low along seated\, with no experience\, mat or workout clothes needed\, 
+ and they leave with a short routine they can repeat at their desk. This 
+ class will be via zoom\, register to access the link! Spaces are limited
+ : Please reserve your spot ahead of attending. (https://portal.campusrec
+ .princeton.edu/Program/GetProgramDetails?courseId=34c87df3-dda0-49eb-a43
+ 8-0af26bf974e1) For questions and reasonable accommodation requests\, re
+ ach out to Aaron White. Stress Less Week (https://campusrec.princeton.ed
+ u/things-do/events/stress-less-week) is sponsored by Princeton Universit
+ y Campus Recreation\, USG\, Campus Club\, CPS\, Campus Dining\, and Peer
+  Health Advisers\, with the goal of\nAudience: First-Year Students\nhttp
+ s://campusrec.princeton.edu/events/face-rejuvenation-workshop
+URL:https://campusrec.princeton.edu/events/face-rejuvenation-workshop
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2728,6 +2446,24 @@ SUMMARY:Women's Ice Hockey vs Penn State
 DESCRIPTION:Women's Ice Hockey vs Penn State\nhttps://www.princeton.edu/e
  vents/2026/womens-ice-hockey-vs-penn-state
 URL:https://www.princeton.edu/events/2026/womens-ice-hockey-vs-penn-state
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:8751cb11d65d5c6f632c6cefbf69c07f
+DTSTAMP:20261123T094019Z
+DTSTART:20261209T230000Z
+DTEND:20261210T000000Z
+SUMMARY:MPP 213: Final Chamber Music Concert
+DESCRIPTION:Princeton students from MPP 213 will perform instrumental cha
+ mber music spanning the 18th\, 19th\, 20th\, and 21st centuries\, featur
+ ing both canonical and non-canonical works. The program highlights ensem
+ ble work developed throughout the course\, culminating in a final perfor
+ mance.TicketingFree\, unticketed\nhttps://www.princeton.edu/events/2026/
+ mpp-213-final-chamber-music-concert
+URL:https://www.princeton.edu/events/2026/mpp-213-final-chamber-music-con
+ cert
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -2899,6 +2635,24 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:4cda73ae91f21fc545073e5f90ca7c97
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T010000Z
+DTEND:20261211T023000Z
+SUMMARY:Treat Yourself Thursday
+LOCATION:Campus Club
+DESCRIPTION:[Stress Less Week]\nCookie DecoratingLocation: Campus Club Jo
+ in us for a fun\, hands-on cookie decorating night where we’ll provide
+  fresh-baked cookies and colorful icings to create edible works of art! 
+ Supplies limited! For questions and reasonable accommodation requests\, 
+ reach out to Aaron White.\nhttps://campusrec.princeton.edu/events/treat-
+ yourself-thursday
+URL:https://campusrec.princeton.edu/events/treat-yourself-thursday
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:a1b09f87c0d6713dbcd0d47003c4601a
 DTSTAMP:20261123T094019Z
 DTSTART:20261211T010000Z
@@ -2965,11 +2719,11 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:832e4fda1e4aabb84dcc71077043d822
-DTSTAMP:20261123T094019Z
+DTSTAMP:20261130T094020Z
 DTSTART:20261211T150000Z
 DTEND:20261211T230000Z
 SUMMARY:Arts at Work: Script to Screen
-LOCATION:Lewis Arts Complex
+LOCATION:Lewis Arts Complex\, Wallace Theater
 DESCRIPTION:Take a deep dive into the ins and outs of Hollywood careers\,
   featuring Princeton alumni working in entertainment.\nhttps://careerdev
  elopment.princeton.edu/events/arts-work-script-screen
@@ -2999,23 +2753,132 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:2d238e241d9251c40ec030ca28e54d5b
-DTSTAMP:20261123T094019Z
+UID:fdff50249cbf7660bdfc8f603f3c4622
+DTSTAMP:20261130T094020Z
 DTSTART:20261211T182000Z
 DTEND:20261211T192000Z
 SUMMARY:Fall 2026 End of Semester Showings in Dance
 DESCRIPTION:End of semester showings of dance works and new student chore
  ography created during fall dance courses\, including showings from cour
  ses in contemporary dance\, ballet\, and dance practices of the African 
- Diaspora.Event ScheduleDecember 3 at 3:15 PM in Murphy Dance Studio\, Le
- wis Arts complex — “Introduction to Ballet” with Tina FehlandtDece
- mber 4 at 11 AM in Ellie’s Dance Studio\, Lewis Arts complex — “Pr
- inceton Dance Festival: Choreography and Performance” with Silas Riene
- r and Aynsley VanderbrouckeDecember 9 at 3 PM in Hearst Dance Theater\, 
- Lewis Arts complex — “The American Experience and Dance\nhttps://www
- .princeton.edu/events/2026/fall-2026-end-semester-showings-dance-2
+ Diaspora.Event ScheduleDecember 2 at 3-4:20 PM in Ellie’s Dance Studio
+ \, Lewis Arts complex — Princeton Arts Fellow Niall Jones and students
+  in “Dancing: Encounters\, Collisions & Ecstasies” invite Princeton 
+ students\, faculty and staff to join them for an open dance/rave space w
+ ith a guest DJ. Come and go at any time.December 3 at 3:15 PM in Murphy 
+ Dance Studio\, Lewis Arts complex — “Introduction \nhttps://www.prin
+ ceton.edu/events/2026/fall-2026-end-semester-showings-dance-3
 URL:https://www.princeton.edu/events/2026/fall-2026-end-semester-showings
- -dance-2
+ -dance-3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:8ad3216e0ce53e2a3cad07041feed43d
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T183000Z
+DTEND:20261211T190000Z
+SUMMARY:Face Rejuvenation Workshop
+DESCRIPTION:[Guided session of gentle facial expressions]\nThe Face Rejuv
+ enation workshop is a guided session of gentle facial exercises\, self-m
+ assage and slow breathing that releases the tension that builds up in th
+ e jaw\, forehead and eyes after long hours of studying. Students can fol
+ low along seated\, with no experience\, mat or workout clothes needed\, 
+ and they leave with a short routine they can repeat at their desk. This 
+ class will be via zoom\, register to access the link! Spaces are limited
+ : Please reserve your spot ahead of attending. (https://portal.campusrec
+ .princeton.edu/Program/GetProgramDetails?courseId=34c87df3-dda0-49eb-a43
+ 8-0af26bf974e1) For questions and reasonable accommodation requests\, re
+ ach out to Aaron White. Stress Less Week (https://campusrec.princeton.ed
+ u/things-do/events/stress-less-week) is sponsored by Princeton Universit
+ y Campus Recreation\, USG\, Campus Club\, CPS\, Campus Dining\, and Peer
+  Health Advisers\, with the goal of\nAudience: First-Year Students\nhttp
+ s://campusrec.princeton.edu/events/face-rejuvenation-workshop
+URL:https://campusrec.princeton.edu/events/face-rejuvenation-workshop
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:acf6a66389b8fe37e3b15a921f80641a
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T183000Z
+DTEND:20261211T193000Z
+SUMMARY:Boba and Matcha Study Break
+DESCRIPTION:Enjoy some Boba before studying\, or\, come make your own mat
+ cha!\nhttps://www.princeton.edu/events/2026/boba-and-matcha-study-break
+URL:https://www.princeton.edu/events/2026/boba-and-matcha-study-break
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e17fff91bbbd4a4dd613e03ea6c455a7
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T204500Z
+DTEND:20261211T214500Z
+SUMMARY:Caroline Heffern Talk - Council on Foreign Relations
+DESCRIPTION:Join Princeton Women in National Security for a talk with Car
+ oline Heffern\, an editor at the Council on Foreign Relations\, on her c
+ areer path and insight into her work!\nhttps://www.princeton.edu/events/
+ 2026/caroline-heffern-talk-council-foreign-relations
+URL:https://www.princeton.edu/events/2026/caroline-heffern-talk-council-f
+ oreign-relations
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:1e5b9259593b1c9889b886bf2fc3a113
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T210000Z
+DTEND:20261211T220000Z
+SUMMARY:Balance In Motion
+LOCATION:Class of 1986 Fitness & Wellness Center
+DESCRIPTION:[Find your inner peace through Aikido]\nStep away from the ru
+ sh and join our workshop to reconnect body and mind through the mindful 
+ movement\, breathing\, and flow of Aikido. In this workshop\, you’ll e
+ xplore how Aikido’s gentle\, flowing techniques can help release tensi
+ on and restore your energy. Through guided exercises in breathing\, awar
+ eness\, and movement\, you’ll discover how\nhttps://campusrec.princeto
+ n.edu/events/balance-motion
+URL:https://campusrec.princeton.edu/events/balance-motion
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:a508df6357a07d6b161c858b8e4e616a
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T210000Z
+DTEND:20261211T230000Z
+SUMMARY:Feel Good Friday
+LOCATION:Class of 1986 Fitness and Wellness Center Lobby
+DESCRIPTION:[Stress Less Week]\nDIY Craft NightLocation: Class of 1986 Fi
+ tness & Wellness Center Join us for a relaxing evening of creativity\, c
+ onnection\, and hands-on fun! All supplies are provided – just bring y
+ ourself and build a bracelet! Hot Cocoa & Tea packets available! Supplie
+ s limited! For questions and reasonable accommodation\nhttps://campusrec
+ .princeton.edu/events/feel-good-friday
+URL:https://campusrec.princeton.edu/events/feel-good-friday
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:29df50853d79c1614b90f4dc7b161327
+DTSTAMP:20261130T094020Z
+DTSTART:20261211T210000Z
+DTEND:20261211T220000Z
+SUMMARY:Tai Chi
+LOCATION:Class of 1986 Fitness & Wellness Center
+DESCRIPTION:[Relaxation in Action]\nIn a world full of pressure of “sho
+ ulds”\, these short sessions are a break to feel the body and\, litera
+ lly\, the forces that move it – just how they already are. Because tha
+ t's physics\, the way nature works. It's movement with awareness! Spaces
+  are limited:\nhttps://campusrec.princeton.edu/events/tai-chi
+URL:https://campusrec.princeton.edu/events/tai-chi
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -3356,19 +3219,6 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:329567e9862b984069c52270898895be
-DTSTAMP:20261123T094019Z
-DTSTART:20261216T000000Z
-DTEND:20261216T010000Z
-SUMMARY:Princeton Salsa Club Classes
-DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
- www.princeton.edu/events/2026/princeton-salsa-club-classes-3
-URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-3
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:55c8425acf9ed648bc50b6001eaa41aa
 DTSTAMP:20261123T094019Z
 DTSTART:20261216T000000Z
@@ -3378,6 +3228,19 @@ DESCRIPTION:The Princeton LDSSA hosts weekly religion classes. All are we
  lcome to come and learn about the Savior Jesus Christ and His gospel.\nh
  ttps://www.princeton.edu/events/2026/ldssa-institute-class-12
 URL:https://www.princeton.edu/events/2026/ldssa-institute-class-12
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:329567e9862b984069c52270898895be
+DTSTAMP:20261123T094019Z
+DTSTART:20261216T000000Z
+DTEND:20261216T010000Z
+SUMMARY:Princeton Salsa Club Classes
+DESCRIPTION:Come learn how to dance salsa! No partner required.\nhttps://
+ www.princeton.edu/events/2026/princeton-salsa-club-classes-3
+URL:https://www.princeton.edu/events/2026/princeton-salsa-club-classes-3
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -3459,6 +3322,30 @@ DESCRIPTION:Meet Pace Center staff to learn about all the summer service
  ents/2026/pace-center-summer-internships-drop-9
 URL:https://www.princeton.edu/events/2026/pace-center-summer-internships-
  drop-9
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:7f27bc71b6d2968d73791f679c56cda8
+DTSTAMP:20261130T094020Z
+DTSTART:20261217T000000Z
+DTEND:20261217T010000Z
+SUMMARY:Library Award Information Session for Princeton Research Day (Und
+ ergraduate Edition)
+DESCRIPTION:If you’re submitting a research poster to Princeton Researc
+ h Day - Undergraduate Edition\, you might consider self-nominating for t
+ he $1\,000 Library Award. During this information session we’ll review
+  the Library Award criteria\, ideas of past award winners and strong con
+ tenders\, and ways that you might use the library for your particular re
+ search project. There will time throughout for any questions you might h
+ ave. There will be three other sessions: Tuesday\, January 12\, 1pm ET T
+ hursday\, January 21\, 8pm ET Wednesday\, February 3\, 6pm ET Can’t at
+ tend any of these sessions? Reach out to make a one\nhttps://www.princet
+ on.edu/events/2026/library-award-information-session-princeton-research-
+ day-undergraduate-edition
+URL:https://www.princeton.edu/events/2026/library-award-information-sessi
+ on-princeton-research-day-undergraduate-edition
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -3698,6 +3585,19 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:5a91270894b29e470f6fad2a0d834c9a
+DTSTAMP:20261123T094019Z
+DTSTART:20261223T000000Z
+DTEND:20261223T010000Z
+SUMMARY:Men's Basketball vs Temple
+DESCRIPTION:Men's Basketball vs Temple\nhttps://www.princeton.edu/events/
+ 2026/mens-basketball-vs-temple
+URL:https://www.princeton.edu/events/2026/mens-basketball-vs-temple
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:23e82f0e70cf1d6fbc244e94ccb8ece2
 DTSTAMP:20261123T094019Z
 DTSTART:20261223T000000Z
@@ -3707,19 +3607,6 @@ DESCRIPTION:The Princeton LDSSA hosts weekly religion classes. All are we
  lcome to come and learn about the Savior Jesus Christ and His gospel.\nh
  ttps://www.princeton.edu/events/2026/ldssa-institute-class-13
 URL:https://www.princeton.edu/events/2026/ldssa-institute-class-13
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:5a91270894b29e470f6fad2a0d834c9a
-DTSTAMP:20261123T094019Z
-DTSTART:20261223T000000Z
-DTEND:20261223T010000Z
-SUMMARY:Men's Basketball vs Temple
-DESCRIPTION:Men's Basketball vs Temple\nhttps://www.princeton.edu/events/
- 2026/mens-basketball-vs-temple
-URL:https://www.princeton.edu/events/2026/mens-basketball-vs-temple
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -3769,6 +3656,24 @@ DESCRIPTION:Join us for a Christmas Eve Worship Service\, preached by Rev
   with Eric Plutz\, University Organist.\nhttps://www.princeton.edu/event
  s/2026/christmas-eve-worship-service
 URL:https://www.princeton.edu/events/2026/christmas-eve-worship-service
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:bc92b8499c137cc11f3341ce09d084db
+DTSTAMP:20261130T094020Z
+DTSTART:20261225T160000Z
+DTEND:20261225T170000Z
+SUMMARY:Christmas Day Worship Service 2026
+LOCATION:Chapel
+DESCRIPTION:A Christmas Day Worship Service with Rev. Dr. Brittany Longsd
+ orf\, Associate Dean of Religious Life and of the Chapel at Princeton Un
+ iversity. This is a service of Holy Communion. Music by soprano Jennifer
+  Borghi '02 and University Organist Eric Plutz.\nhttps://chapel.princeto
+ n.edu/events/christmas-day-worship-service-2026
+URL:https://chapel.princeton.edu/events/christmas-day-worship-service-202
+ 6
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -3922,6 +3827,26 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:122cf5ceeff62c27ce9a8ed1625953cd
+DTSTAMP:20261130T094020Z
+DTSTART:20270103T160000Z
+DTEND:20270103T170000Z
+SUMMARY:Sunday Worship Service
+LOCATION:Chapel
+DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
+ d by the dean of religious life and of the chapel\, that draws students\
+ , faculty\, staff\, and community members together to hear God’s word\
+ , sing praises\, and pray for the University and the world. For those un
+ able to attend in person\, this service will be live streamed on the ORL
+  YouTube page available through this link(Link is external) (https://www
+ .youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.e
+ du/events/sunday-worship-service-42
+URL:https://chapel.princeton.edu/events/sunday-worship-service-42
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:c5c96db0a6ba7912f9ffda301f14440c
 DTSTAMP:20261123T094019Z
 DTSTART:20270103T160000Z
@@ -4034,6 +3959,319 @@ DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
  u/events/2026/site-exhibition-carlos-agredano-36
 URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
  -36
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:dc346a250eb7901e357333f2c9d7b713
+DTSTAMP:20261130T094020Z
+DTSTART:20270108T130000Z
+DTEND:20270108T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-37
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -37
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e46cba11bda81a30b576786ea1dfeed7
+DTSTAMP:20261130T094020Z
+DTSTART:20270108T170000Z
+DTEND:20270108T180000Z
+SUMMARY:Academic Power Tools for Princeton Research Day: Zotero and More!
+DESCRIPTION:Get your sources organized for this year's Princeton Research
+  Day - Undergraduate Edition. This 30-minute virtual workshop will focus
+  on Zotero\, but will also briefly introduce you to other similar tools\
+ , including Mendeley and Endnote. We will cover setting up an account\, 
+ importing citations from library databases and web pages\, and deploying
+  the references into a Word document. Please watch this six-minute video
+  before the workshop.\nhttps://www.princeton.edu/events/2026/academic-po
+ wer-tools-princeton-research-day-zotero-and-more
+URL:https://www.princeton.edu/events/2026/academic-power-tools-princeton-
+ research-day-zotero-and-more
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:b1202ed68d9c6f53d19744043fb983c6
+DTSTAMP:20261130T094020Z
+DTSTART:20270108T220000Z
+DTEND:20270108T230000Z
+SUMMARY:M/W Swimming vs Notre Dame\, Navy\, & Delaware
+DESCRIPTION:M/W Swimming vs Notre Dame\, Navy\, & Delaware\nhttps://www.p
+ rinceton.edu/events/2026/mw-swimming-vs-notre-dame-navy-delaware
+URL:https://www.princeton.edu/events/2026/mw-swimming-vs-notre-dame-navy-
+ delaware
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:e640c3cebcf7366def7fc2db8bcbbe0c
+DTSTAMP:20261130T094020Z
+DTSTART:20270108T230000Z
+DTEND:20270109T000000Z
+SUMMARY:Women's Ice Hockey vs Union
+DESCRIPTION:Women's Ice Hockey vs Union\nhttps://www.princeton.edu/events
+ /2026/womens-ice-hockey-vs-union
+URL:https://www.princeton.edu/events/2026/womens-ice-hockey-vs-union
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:a35a88f0e39ba226af87fdd66a05e6fc
+DTSTAMP:20261130T094020Z
+DTSTART:20270109T160000Z
+DTEND:20270109T170000Z
+SUMMARY:M/W Swimming vs Notre Dame\, Navy\, & Delaware
+DESCRIPTION:M/W Swimming vs Notre Dame\, Navy\, & Delaware\nhttps://www.p
+ rinceton.edu/events/2026/mw-swimming-vs-notre-dame-navy-delaware-0
+URL:https://www.princeton.edu/events/2026/mw-swimming-vs-notre-dame-navy-
+ delaware-0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:7064b620d8da1594f6b36d652152edef
+DTSTAMP:20261130T094020Z
+DTSTART:20270109T200000Z
+DTEND:20270109T210000Z
+SUMMARY:Women's Ice Hockey vs RPI
+DESCRIPTION:Women's Ice Hockey vs RPI\nhttps://www.princeton.edu/events/2
+ 026/womens-ice-hockey-vs-rpi
+URL:https://www.princeton.edu/events/2026/womens-ice-hockey-vs-rpi
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:752da8f55c5f11fd053b5b3346aacaad
+DTSTAMP:20261130T094020Z
+DTSTART:20270110T160000Z
+DTEND:20270110T170000Z
+SUMMARY:Worship Service in the University Chapel
+DESCRIPTION:An ecumenical Worship Service that draws students\, faculty\,
+  staff\, and community members together to hear God's word\, sing praise
+ s\, and pray for the University and the world.\nhttps://www.princeton.ed
+ u/events/2026/worship-service-university-chapel-18
+URL:https://www.princeton.edu/events/2026/worship-service-university-chap
+ el-18
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:14b13a96fd5eb32199e5a92ebf914798
+DTSTAMP:20261130T094020Z
+DTSTART:20270110T170000Z
+DTEND:20270110T180000Z
+SUMMARY:M/W Squash vs Trinity
+DESCRIPTION:M/W Squash vs Trinity\nhttps://www.princeton.edu/events/2026/
+ mw-squash-vs-trinity
+URL:https://www.princeton.edu/events/2026/mw-squash-vs-trinity
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:f68747ff870788e83dd09902ec8502ef
+DTSTAMP:20261130T094020Z
+DTSTART:20270110T170000Z
+DTEND:20270110T180000Z
+SUMMARY:Wrestling vs Pittsburgh
+DESCRIPTION:Wrestling vs Pittsburgh\nhttps://www.princeton.edu/events/202
+ 6/wrestling-vs-pittsburgh
+URL:https://www.princeton.edu/events/2026/wrestling-vs-pittsburgh
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:bcf44d63160adcd55bc3fa1c01a8bb17
+DTSTAMP:20261130T094020Z
+DTSTART:20270111T130000Z
+DTEND:20270111T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-38
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -38
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:b46fb9a1cdc9c31f1268692bc6a15c25
+DTSTAMP:20261130T094020Z
+DTSTART:20270112T130000Z
+DTEND:20270112T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-39
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -39
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:83ae8fe6fbad9399d27f041524f8b380
+DTSTAMP:20261130T094020Z
+DTSTART:20270112T180000Z
+DTEND:20270112T190000Z
+SUMMARY:Library Award Information Session for Princeton Research Day (Und
+ ergraduate Edition)
+DESCRIPTION:If you’re submitting a research poster to Princeton Researc
+ h Day - Undergraduate Edition\, you might consider self-nominating for t
+ he $1\,000 Library Award. During this information session we’ll review
+  the Library Award criteria\, ideas of past award winners and strong con
+ tenders\, and ways that you might use the library for your particular re
+ search project. There will time throughout for any questions you might h
+ ave. There will be two other sessions: Thursday\, January 21\, 8pm ET We
+ dnesday\, February 3\, 6pm ET Can’t attend any of these sessions? Reac
+ h out to make a one-on-one appointment. Photo cre\nhttps://www.princeton
+ .edu/events/2026/library-award-information-session-princeton-research-da
+ y-undergraduate-edition-0
+URL:https://www.princeton.edu/events/2026/library-award-information-sessi
+ on-princeton-research-day-undergraduate-edition-0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:5de831a830c9cefe94b50e2b6e4139a1
+DTSTAMP:20261130T094020Z
+DTSTART:20270113T130000Z
+DTEND:20270113T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-40
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -40
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:82a574aafdc46becde73f1e2eea8ad40
+DTSTAMP:20261130T094020Z
+DTSTART:20270113T150000Z
+DTEND:20270113T160000Z
+SUMMARY:Fencing vs NJIT & Wagner
+DESCRIPTION:Fencing vs NJIT & Wagner\nhttps://www.princeton.edu/events/20
+ 26/fencing-vs-njit-wagner
+URL:https://www.princeton.edu/events/2026/fencing-vs-njit-wagner
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:802bc694a24f5aeef3324b8b8a335777
+DTSTAMP:20261130T094020Z
+DTSTART:20270113T223000Z
+DTEND:20270113T233000Z
+SUMMARY:Sound Journey
+DESCRIPTION:Sound healing practitioner Ruth Cunningham presents composed 
+ and improvised music for meditation\, contemplation\, and prayer.\nhttps
+ ://www.princeton.edu/events/2026/sound-journey-1
+URL:https://www.princeton.edu/events/2026/sound-journey-1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:1f4b46a2eeaea7edac7b4f4a3a1608c4
+DTSTAMP:20261130T094020Z
+DTSTART:20270114T130000Z
+DTEND:20270114T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-41
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -41
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:321fc53eeaf4c5d27d3507717214e872
+DTSTAMP:20261130T094020Z
+DTSTART:20270114T170000Z
+DTEND:20270114T180000Z
+SUMMARY:Faculty and staff Bible study
+DESCRIPTION:Open Bible study over lunch for Princeton staff and faculty -
+  hosted by Princeton Christian Fellowship and Faculty Commons\nhttps://w
+ ww.princeton.edu/events/2026/faculty-and-staff-bible-study-6
+URL:https://www.princeton.edu/events/2026/faculty-and-staff-bible-study-6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:4e511c307bfd64aed4d310850d059fd3
+DTSTAMP:20261130T094020Z
+DTSTART:20270115T130000Z
+DTEND:20270115T140000Z
+SUMMARY:Site: Exhibition by Carlos Agredano
+DESCRIPTION:Recent 2025-26 Hodder Fellow Carlos Agredano showcases new wo
+ rk in the exhibition\, Site\, in the Hurley Gallery at the Lewis Arts co
+ mplex.Site follows the history of the chemical industry in twentieth-cen
+ tury New Jersey\, whose factories supplied pesticides\, plastics\, and m
+ unitions to American border enforcement and the United States military. 
+ Networks of industrial firms ran from Perth Amboy\, Princeton\, Los Alam
+ os\, Bien Hoa\, to Basrah\, and their inventions left behind a toxic leg
+ acy both at home and abroad. In response to the negative environmental i
+ mpact caused by the chemical industry\, Congre\nhttps://www.princeton.ed
+ u/events/2026/site-exhibition-carlos-agredano-42
+URL:https://www.princeton.edu/events/2026/site-exhibition-carlos-agredano
+ -42
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

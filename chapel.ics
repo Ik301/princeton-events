@@ -5,42 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:b8991d8cad534c5c19d81e6f67cc4202
-DTSTAMP:20261123T094019Z
-DTSTART:20261124T000000Z
-DTEND:20261124T010000Z
-SUMMARY:Thanksgiving Service
-LOCATION:Chapel
-DESCRIPTION:All are welcome to this Thanksgiving Worship Service in the U
- niversity Chapel\, sponsored by the Office of Religious Life and Princet
- on Clergy Association.\nhttps://chapel.princeton.edu/events/thanksgiving
- -service
-URL:https://chapel.princeton.edu/events/thanksgiving-service
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:bb81bb6d435a9ed69b1d3986ca6ad4cb
-DTSTAMP:20261123T094019Z
-DTSTART:20261129T160000Z
-DTEND:20261129T170000Z
-SUMMARY:Sunday Worship Service
-LOCATION:Chapel
-DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
- d by the dean of religious life and of the chapel\, that draws students\
- , faculty\, staff\, and community members together to hear God’s word\
- , sing praises\, and pray for the University and the world. For those un
- able to attend in person\, this service will be live streamed on the ORL
-  YouTube page available through this link(Link is external) (https://www
- .youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.e
- du/events/sunday-worship-service-42
-URL:https://chapel.princeton.edu/events/sunday-worship-service-42
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:2d1a8cd10044db2c48b6ea5acfc2b707
 DTSTAMP:20261123T094019Z
 DTSTART:20261203T173000Z
@@ -193,6 +157,44 @@ DESCRIPTION:Join us in the magnificent University Chapel for a very speci
  ts/christmas-eve-worship-service-2026
 URL:https://chapel.princeton.edu/events/christmas-eve-worship-service-202
  6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:bc92b8499c137cc11f3341ce09d084db
+DTSTAMP:20261130T094020Z
+DTSTART:20261225T160000Z
+DTEND:20261225T170000Z
+SUMMARY:Christmas Day Worship Service 2026
+LOCATION:Chapel
+DESCRIPTION:A Christmas Day Worship Service with Rev. Dr. Brittany Longsd
+ orf\, Associate Dean of Religious Life and of the Chapel at Princeton Un
+ iversity. This is a service of Holy Communion. Music by soprano Jennifer
+  Borghi '02 and University Organist Eric Plutz.\nhttps://chapel.princeto
+ n.edu/events/christmas-day-worship-service-2026
+URL:https://chapel.princeton.edu/events/christmas-day-worship-service-202
+ 6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:122cf5ceeff62c27ce9a8ed1625953cd
+DTSTAMP:20261130T094020Z
+DTSTART:20270103T160000Z
+DTEND:20270103T170000Z
+SUMMARY:Sunday Worship Service
+LOCATION:Chapel
+DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
+ d by the dean of religious life and of the chapel\, that draws students\
+ , faculty\, staff\, and community members together to hear God’s word\
+ , sing praises\, and pray for the University and the world. For those un
+ able to attend in person\, this service will be live streamed on the ORL
+  YouTube page available through this link(Link is external) (https://www
+ .youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.e
+ du/events/sunday-worship-service-42
+URL:https://chapel.princeton.edu/events/sunday-worship-service-42
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

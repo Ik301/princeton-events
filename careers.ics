@@ -5,24 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:168ca70fe6b73309c3a93e5a3fe97b5c
-DTSTAMP:20261123T094019Z
-DTSTART:20261123T190000Z
-DTEND:20261123T210000Z
-SUMMARY:Drop-in Advising for Undergraduate Students
-LOCATION:Center for Career Development
-DESCRIPTION:Drop-ins are 20-minute\, advising sessions for undergraduates
-  that do not require an appointment. In-person drop-ins for the fall sem
- ester begin on Monday\, August 31 and are held most weekdays from 2-4 p.
- m.\nhttps://careerdevelopment.princeton.edu/events/drop-advising-undergr
- aduate-students-28
-URL:https://careerdevelopment.princeton.edu/events/drop-advising-undergra
- duate-students-28
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:3f4505aabcedaa9b944f5bd2b2534124
 DTSTAMP:20261123T094019Z
 DTSTART:20261201T050000Z
@@ -57,6 +39,25 @@ DESCRIPTION:Looking to polish your resume before your next internship or
   all undergraduate students regardless of\nhttps://careerdevelopment.pri
  nceton.edu/events/pca-resume-reviews
 URL:https://careerdevelopment.princeton.edu/events/pca-resume-reviews
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:18ed56f6b16920580e1c88b07cfb85c7
+DTSTAMP:20261130T094020Z
+DTSTART:20261202T220000Z
+DTEND:20261203T000000Z
+SUMMARY:Pathways into Immigration Work
+LOCATION:McCosh 10
+DESCRIPTION:Princeton Students for Immigrant Empowerment (PSIE) is a Pace
+  Center student organization that partners with LALDEF and local nonprof
+ its to support immigrant communities in the Princeton area. This panel i
+ ntroduces students to career opportunities in immigration law\, public p
+ olicy\, nonprofit advocacy and\nhttps://careerdevelopment.princeton.edu/
+ events/pathways-immigration-work
+URL:https://careerdevelopment.princeton.edu/events/pathways-immigration-w
+ ork
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -156,11 +157,11 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:832e4fda1e4aabb84dcc71077043d822
-DTSTAMP:20261123T094019Z
+DTSTAMP:20261130T094020Z
 DTSTART:20261211T150000Z
 DTEND:20261211T230000Z
 SUMMARY:Arts at Work: Script to Screen
-LOCATION:Lewis Arts Complex
+LOCATION:Lewis Arts Complex\, Wallace Theater
 DESCRIPTION:Take a deep dive into the ins and outs of Hollywood careers\,
   featuring Princeton alumni working in entertainment.\nhttps://careerdev
  elopment.princeton.edu/events/arts-work-script-screen
