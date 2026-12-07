@@ -5,51 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:de1b08ad9325f980a9c554a96701c69c
-DTSTAMP:20261123T094019Z
-DTSTART:20261201T050000Z
-DTEND:20261202T050000Z
-SUMMARY:2026 Giving Tuesday
-DESCRIPTION:[in conjunction with Tiger Athletics Giving Day (TAGD)]\nCamp
- us Recreation is excited to encourage our Sport Club Friends Groups and 
- TeamRec Staff to consider donating on National Giving Tuesday – Tuesda
- y\, December 1\, 2026. NOTE: These efforts are separate from any challen
- ge through varsity Athletics and winners will be announced in December. 
- Please note that progress and results for these efforts will NOT be part
-  of the official TAGD leaderboard that will be visible that day. The mon
- ey raised on this day will support students who are creating community o
- n our campus through their sport club team or their role within Campus R
- ecreation. Our club teams (https://campusrec.princeton.edu/sports/sport-
- clubs) compete locally\, regionally\, and nationally\, and\, even more i
- mportantly\, they create a place for connection through sport and friend
- ships that will last a lifetime. Our TeamRec staff (https://campusrec.pr
- inceton.edu/about-us/student-employment) \nhttps://campusrec.princeton.e
- du/events/2026-giving-tuesday
-URL:https://campusrec.princeton.edu/events/2026-giving-tuesday
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:ce77411e4d64df89b07e1df69354c42f
-DTSTAMP:20261123T094019Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261205
-SUMMARY:Winter Fitness Fest
-LOCATION:Class of 1986 Fitness & Wellness Center / Wilkinson Fitness Cent
- er (Meadows Campus)
-DESCRIPTION:[Fitness Event]\n**Winter\, it's the most wonderful time of t
- he year to test your mind and speed to win Campus Rec Swag!** Gym member
- s have the option to ski 100 meters on the SkiErg fitness activity and/o
- r guess how many candy canes are in a jar. Participants Must: Stop at th
- e Front Desk of the Class of 1986 Fitness & Wellness Center or\nhttps://
- campusrec.princeton.edu/events/winter-fitness-fest-3
-URL:https://campusrec.princeton.edu/events/winter-fitness-fest-3
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:aa90c30dbfabe69d8bac965fed53c247
 DTSTAMP:20261130T094020Z
 DTSTART;VALUE=DATE:20261207
@@ -69,11 +24,11 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:5b77d12140a82c58d9b8a673ccc13f3b
-DTSTAMP:20261130T094020Z
+DTSTAMP:20261207T094019Z
 DTSTART:20261208T140000Z
 DTEND:20261209T020000Z
 SUMMARY:Take-it-Easy Tuesday
-LOCATION:Huo Coffee Club & Frist
+LOCATION:Coffee Club at Campus Club & Frist
 DESCRIPTION:[Stress Less Week]\n**Face Masks & Hot Drinks** **Location: C
  offee Club at Campus Club** Pick up a face mask\, chapstick\, and a Coff
  ee Club voucher that can be redeemed through 6pm on Friday\, 12/11. Give

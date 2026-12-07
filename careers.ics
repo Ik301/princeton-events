@@ -5,136 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:3f4505aabcedaa9b944f5bd2b2534124
-DTSTAMP:20261123T094019Z
-DTSTART:20261201T050000Z
-DTEND:20261202T050000Z
-SUMMARY:Internships in Global Health\, Center for Health and Wellbeing - 
- Application Deadline
-DESCRIPTION:Fully-funded summer internships in the U.S. and abroad that e
- xplore multidisciplinary aspects of global health for students in the so
- cial sciences\, natural sciences\, humanities and engineering\, both pre
- -med and not. Apply by December 1\, 2026. - Graduate Students - Undergra
- duate Students [Internship Deadline](https://careerdevelopment.princeton
- .edu/event-category/internship-deadline) Dec 2\nAudience: Graduate Stude
- nts\nhttps://careerdevelopment.princeton.edu/events/internships-global-h
- ealth-center-health-and-wellbeing-application-deadline
-URL:https://careerdevelopment.princeton.edu/events/internships-global-hea
- lth-center-health-and-wellbeing-application-deadline
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:65576bbc784908f9b10a76b406f4c902
-DTSTAMP:20261123T094019Z
-DTSTART:20261202T220000Z
-DTEND:20261202T230000Z
-SUMMARY:PCA Resume Reviews
-LOCATION:TBD
-DESCRIPTION:Looking to polish your resume before your next internship or 
- job application? Get a personalized\, one-on-one resume review from a Pe
- er Career Adviser (PCA). They'll provide advice on strengthening your re
- sume and highlighting your skills and experiences. This event is open to
-  all undergraduate students regardless of\nhttps://careerdevelopment.pri
- nceton.edu/events/pca-resume-reviews
-URL:https://careerdevelopment.princeton.edu/events/pca-resume-reviews
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:18ed56f6b16920580e1c88b07cfb85c7
-DTSTAMP:20261130T094020Z
-DTSTART:20261202T220000Z
-DTEND:20261203T000000Z
-SUMMARY:Pathways into Immigration Work
-LOCATION:McCosh 10
-DESCRIPTION:Princeton Students for Immigrant Empowerment (PSIE) is a Pace
-  Center student organization that partners with LALDEF and local nonprof
- its to support immigrant communities in the Princeton area. This panel i
- ntroduces students to career opportunities in immigration law\, public p
- olicy\, nonprofit advocacy and\nhttps://careerdevelopment.princeton.edu/
- events/pathways-immigration-work
-URL:https://careerdevelopment.princeton.edu/events/pathways-immigration-w
- ork
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b66a97675dc84d55b83e73c252020a34
-DTSTAMP:20261123T094019Z
-DTSTART:20261202T233000Z
-DTEND:20261203T003000Z
-SUMMARY:Lazard Information Session (2028 Summer Analyst Recruiting)
-LOCATION:Lewis Library 120
-DESCRIPTION:Princeton undergraduate sophomores are invited to attend Laza
- rd's on‑campus information session. This is an opportunity to learn ab
- out Lazard’s Financial Advisory business and network in person with th
- e banking team.\nhttps://careerdevelopment.princeton.edu/events/lazard-i
- nformation-session-2028-summer-analyst-recruiting
-URL:https://careerdevelopment.princeton.edu/events/lazard-information-ses
- sion-2028-summer-analyst-recruiting
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:8fa3a30f72805b98ab06777449dc72eb
-DTSTAMP:20261123T094019Z
-DTSTART:20261203T010000Z
-DTEND:20261203T030000Z
-SUMMARY:PCA Chats at Frist Late Meal
-LOCATION:Frist Campus Center\, A level
-DESCRIPTION:Stop by and talk to Peer Career Advisers (PCAs) who are train
- ed by the Center for Career Development. They can answer your career dev
- elopment questions and share their experiences from a peer perspective.\
- nhttps://careerdevelopment.princeton.edu/events/pca-chats-frist-late-mea
- l-0
-URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist-late-m
- eal-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:3c17ec395da8b6b0586aa74eab99be88
-DTSTAMP:20261123T094019Z
-DTSTART:20261204T170000Z
-DTEND:20261204T183000Z
-SUMMARY:From Blueprint to Built: Inside Construction Management and Desig
- n-Build
-LOCATION:Center for Career Development
-DESCRIPTION:This session will introduce Shawmut and explore the roles of 
- a general contractor\, construction manager and design-builder—from ea
- rly planning and budgeting through construction and turnover.\nhttps://c
- areerdevelopment.princeton.edu/events/blueprint-built-inside-constructio
- n-management-and-design-build
-URL:https://careerdevelopment.princeton.edu/events/blueprint-built-inside
- -construction-management-and-design-build
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:1e258edf62518684860956d67750a879
-DTSTAMP:20261123T094019Z
-DTSTART:20261204T203000Z
-DTEND:20261204T223000Z
-SUMMARY:PCA Chats at Frist
-LOCATION:Frist Campus Center\, 100 Level Table C2 (by Witherspoon Cafe)
-DESCRIPTION:Stop by and talk to Peer Career Advisers (PCAs) who are train
- ed by the Center for Career Development - and grab a treat at the Wither
- spoon Cafe\, on us. The PCAs can answer your questions and share their e
- xperiences from a peer perspective.\nhttps://careerdevelopment.princeton
- .edu/events/pca-chats-frist
-URL:https://careerdevelopment.princeton.edu/events/pca-chats-frist
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:53792a53cef4da36d839e8b42c65d309
 DTSTAMP:20261123T094019Z
 DTSTART:20261207T050000Z
@@ -156,10 +26,10 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
-UID:832e4fda1e4aabb84dcc71077043d822
-DTSTAMP:20261130T094020Z
-DTSTART:20261211T150000Z
-DTEND:20261211T230000Z
+UID:bcb926cd0f466f031d5c7046e5a502ad
+DTSTAMP:20261207T094019Z
+DTSTART:20261211T143000Z
+DTEND:20261211T223000Z
 SUMMARY:Arts at Work: Script to Screen
 LOCATION:Lewis Arts Complex\, Wallace Theater
 DESCRIPTION:Take a deep dive into the ins and outs of Hollywood careers\,
@@ -173,7 +43,7 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:e0dec50691a8375aefce453863249f2e
-DTSTAMP:20261123T094019Z
+DTSTAMP:20261207T094019Z
 DTSTART:20270103T050000Z
 DTEND:20270104T050000Z
 SUMMARY:Project 55 Fellowship Program (Princeton AlumniCorps) - Applicati
@@ -184,13 +54,175 @@ DESCRIPTION:The Project 55 Fellowship is a 12-month journey where recent
  ivic engagement and commitment to social change across all professions. 
  Apply by January 3\, 2027 - Alumni - Undergraduate Students [Fellowship 
  Deadline](https://careerdevelopment.princeton.edu/event-category/fellows
- hip-deadline) Princeton University is committed to equal opportunity and
-  non-discrimination. To maximize excellence\, we seek talent from all se
- gments of American society and the worl\nAudience: Alumni\nhttps://caree
- rdevelopment.princeton.edu/events/project-55-fellowship-program-princeto
- n-alumnicorps-application-deadline
+ hip-deadline) Jan 10\nAudience: Alumni\nhttps://careerdevelopment.prince
+ ton.edu/events/project-55-fellowship-program-princeton-alumnicorps-appli
+ cation-deadline
 URL:https://careerdevelopment.princeton.edu/events/project-55-fellowship-
  program-princeton-alumnicorps-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:a7c96b86ef9cb4665bd198ba20d49957
+DTSTAMP:20261207T094019Z
+DTSTART:20270110T050000Z
+DTEND:20270111T050000Z
+SUMMARY:Siegel Public Interest Technology Summer Fellowship - Application
+  Deadline
+DESCRIPTION:The [Siegel Public Interest Technology Summer Fellowship Link
+  is external](https://citp.princeton.edu/programs/siegel-public-interest
+ -technology-summer-fellowship-pit-sf) is aimed at rising juniors and sen
+ iors interested in getting first-hand experience working on technology p
+ olicy at the federal\, state\, and… Undergraduate Students [Internship
+  Deadline](https://careerdevelopment.princeton.edu/event-category/intern
+ ship-deadline) Jan 11\nhttps://careerdevelopment.princeton.edu/events/si
+ egel-public-interest-technology-summer-fellowship-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/siegel-public-interest
+ -technology-summer-fellowship-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:a1c647f35b6a0551cf9d43ce8385c1f3
+DTSTAMP:20261207T094019Z
+DTSTART:20270111T050000Z
+DTEND:20270112T050000Z
+SUMMARY:Andlinger Center for Energy and the Environment (ACEE) Summer Int
+ ernships - Application Deadline
+DESCRIPTION:The Andlinger Center for Energy and the Environment (ACEE) in
+ vites Princeton undergraduates (first-years\, sophomores\, juniors) to a
+ pply for paid summer internships related to the center’s mission of fi
+ nding solutions to secure our energy and environmental future. Funding w
+ ill be provided for: 1) energy-related research projects performed under
+  the direction of faculty\, or 2) work at nonprofit organizations outsid
+ e the university. If selected\, students receive a stipend for eight to 
+ 10 weeks of summer research. Apply by January 11\, 2027.\nhttps://career
+ development.princeton.edu/events/andlinger-center-energy-and-environment
+ -acee-summer-internships-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/andlinger-center-energ
+ y-and-environment-acee-summer-internships-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:802c6aa1e2c4e631f71441c5f27f34a2
+DTSTAMP:20261207T094019Z
+DTSTART:20270111T050000Z
+DTEND:20270112T050000Z
+SUMMARY:Garden State Fellowship (GSF) - Application Deadline
+DESCRIPTION:GSF is a New Jersey-based\, post-graduate opportunity awarded
+  to undergraduate seniors across majors. Fellows will dedicate their fel
+ lowship year to research\, advocacy\, and other activities related to pu
+ blic policy-making with their host organization. Concurrently\, fellows 
+ will participate in programming – skill-building workshops\, topical c
+ onferences\, and excursions statewide – to enhance their experience an
+ d build their capacities. The Princeton School of Public and Internation
+ al Affairs will select fellows who will put their training to work at th
+ e frontier of policy making\, building on their skills of social science
+  research and effective writing while developing experience in policy ad
+ vocacy\, organizing\, and implementation within a given policy domain. F
+ ormer and current placements include: ACLU-NJ\, Education Law Center\, F
+ air Share Housing Center (FSHC)\, Make the Road NJ\, Monarch Hou\nhttps:
+ //careerdevelopment.princeton.edu/events/garden-state-fellowship-gsf-app
+ lication-deadline
+URL:https://careerdevelopment.princeton.edu/events/garden-state-fellowshi
+ p-gsf-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:5d7596b97b31f3e78ca1d11e50e9a6ef
+DTSTAMP:20261207T094019Z
+DTSTART:20270112T050000Z
+DTEND:20270113T050000Z
+SUMMARY:High Meadows Environmental Institute (HMEI) Internship Program - 
+ Application Deadline
+DESCRIPTION:Mentored assignments with Princeton faculty and other qualifi
+ ed hosts. Focus is on global environmental issues including climate scie
+ nce\, energy alternatives\, water\, health\, biodiversity\, conservation
+ \, ocean biogeochemistry and sustainability. Many involve field research
+ \, including international destinations. Selected students will receive 
+ a weekly stipend to defray their cost of living for the duration of thei
+ r internship\, and an award to cover the cost of international travel (i
+ f applicable). Support is for full-time work (35 hours per week for a mi
+ nimum of eight weeks). Students must be matriculated at the time of appl
+ ication through the following fall. Apply by January 12\, 2027 at 2 p.m.
+ \nhttps://careerdevelopment.princeton.edu/events/high-meadows-environmen
+ tal-institute-hmei-internship-program-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/high-meadows-environme
+ ntal-institute-hmei-internship-program-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:590bc710b9737a3fdde0181619a1ea92
+DTSTAMP:20261207T094019Z
+DTSTART:20270112T050000Z
+DTEND:20270113T050000Z
+SUMMARY:John C. Bogle ‘51 Fellows in Civic Service (Internship)\, Pace 
+ Center - Application Open
+DESCRIPTION:The John C. Bogle ‘51 Fellows in Civic Service program (Bog
+ le Fellowship) offers support and funding for students who — like Jack
+  Bogle\, the program’s namesake — have a specific passion they would
+  like to pursue related to service and civic engagement. Bogle Fellows a
+ re first years\, sophomores and juniors who design their own summer inte
+ rnship or project in any area of academic/career interest in collaborati
+ on with a host partner. Fellowships must be eight weeks long. Most Bogle
+  Fellowships take place in the United States or in an applicant’s home
+  country. In addition to their weekly fellowship stipends\, Bogle Fellow
+ s are also eligible to receive micro-grants to fund independent civic en
+ gagement projects during the summer. During the summer\, Bogle Fellows p
+ articipate in weekly online peer-facilitated cohort discussions. All Fel
+ lows receive additional advising and opportunities for profes\nhttps://c
+ areerdevelopment.princeton.edu/events/john-c-bogle-%E2%80%9851-fellows-c
+ ivic-service-internship-pace-center-application-open
+URL:https://careerdevelopment.princeton.edu/events/john-c-bogle-%E2%80%98
+ 51-fellows-civic-service-internship-pace-center-application-open
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:c183a6a4108fbf009d1d72a62281fe15
+DTSTAMP:20261207T094019Z
+DTSTART:20270112T050000Z
+DTEND:20270113T050000Z
+SUMMARY:Projects for Peace\, Pace Center - Application Deadline
+DESCRIPTION:An opportunity for Princeton undergraduates to design their o
+ wn grassroots peace project that they themselves will implement in the s
+ ummer. After a competitive on campus process selected projects will then
+  be forwarded to the national office for review. Selected projects will 
+ be $10\,000 each for implementation (students may apply individually or 
+ in a group). Note: This is a national program. Princeton will submit can
+ didates and alternate to the Davis committee for review. Apply by Januar
+ y 12\, 2027.\nhttps://careerdevelopment.princeton.edu/events/projects-pe
+ ace-pace-center-application-deadline
+URL:https://careerdevelopment.princeton.edu/events/projects-peace-pace-ce
+ nter-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:0da0d097c4844d1b337c6f5825240b6f
+DTSTAMP:20261207T094019Z
+DTSTART:20270113T190000Z
+DTEND:20270113T201500Z
+SUMMARY:First Year Career Launchpad Cohort
+LOCATION:Zoom
+DESCRIPTION:This is a two-part cohort group designed to give first-year s
+ tudents a head start on building skills and understanding their next ste
+ ps for career exploration. The cohort meetings will be held on the follo
+ wing dates: Meeting 1: January 13 at 2 p.m. ET on ZoomMeeting 2: January
+  20 at 2 p.m. ET on Zoom\nhttps://careerdevelopment.princeton.edu/events
+ /first-year-career-launchpad-cohort
+URL:https://careerdevelopment.princeton.edu/events/first-year-career-laun
+ chpad-cohort
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
