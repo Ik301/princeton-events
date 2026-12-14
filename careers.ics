@@ -5,45 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:53792a53cef4da36d839e8b42c65d309
-DTSTAMP:20261123T094019Z
-DTSTART:20261207T050000Z
-DTEND:20261208T050000Z
-SUMMARY:International Internship Program (IIP) - Application Deadline
-DESCRIPTION:Generously-funded\, summer internships in various industries 
- and occupations in over 50 countries. Internships are funded by the Univ
- ersity and will be no more than eight weeks. IIP offers students the opp
- ortunity to fulfill academic and pre-professional goals while living and
-  working abroad. Interns have held positions in government\, media\, edu
- cation\, public health and nongovernmental organizations\, as well as fi
- nancial and research institutions. Remote opportunities are also availab
- le. Apply by December 7\, 2026.\nhttps://careerdevelopment.princeton.edu
- /events/international-internship-program-iip-application-deadline
-URL:https://careerdevelopment.princeton.edu/events/international-internsh
- ip-program-iip-application-deadline
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:bcb926cd0f466f031d5c7046e5a502ad
-DTSTAMP:20261207T094019Z
-DTSTART:20261211T143000Z
-DTEND:20261211T223000Z
-SUMMARY:Arts at Work: Script to Screen
-LOCATION:Lewis Arts Complex\, Wallace Theater
-DESCRIPTION:Take a deep dive into the ins and outs of Hollywood careers\,
-  featuring Princeton alumni working in entertainment.\nhttps://careerdev
- elopment.princeton.edu/events/arts-work-script-screen
-URL:https://careerdevelopment.princeton.edu/events/arts-work-script-scree
- n
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:e0dec50691a8375aefce453863249f2e
-DTSTAMP:20261207T094019Z
+DTSTAMP:20261214T094020Z
 DTSTART:20270103T050000Z
 DTEND:20270104T050000Z
 SUMMARY:Project 55 Fellowship Program (Princeton AlumniCorps) - Applicati
@@ -54,11 +17,38 @@ DESCRIPTION:The Project 55 Fellowship is a 12-month journey where recent
  ivic engagement and commitment to social change across all professions. 
  Apply by January 3\, 2027 - Alumni - Undergraduate Students [Fellowship 
  Deadline](https://careerdevelopment.princeton.edu/event-category/fellows
- hip-deadline) Jan 10\nAudience: Alumni\nhttps://careerdevelopment.prince
- ton.edu/events/project-55-fellowship-program-princeton-alumnicorps-appli
- cation-deadline
+ hip-deadline) Jan 6\nAudience: Alumni\nhttps://careerdevelopment.princet
+ on.edu/events/project-55-fellowship-program-princeton-alumnicorps-applic
+ ation-deadline
 URL:https://careerdevelopment.princeton.edu/events/project-55-fellowship-
  program-princeton-alumnicorps-application-deadline
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:909c16b4118aa7c1d9c146e176f31610
+DTSTAMP:20261214T094020Z
+DTSTART:20270106T163000Z
+DTEND:20270106T173000Z
+SUMMARY:Graduate Student Career Elevation Program
+DESCRIPTION:This program is for graduate students who are considering car
+ eers beyond academia\, as well as those who are still deciding on their 
+ path. It is open to Ph.D. students of all years and disciplines. Partici
+ pants will attend four virtual small group meetings with a professional 
+ career adviser\, Graduate Student Peer Career Advisers (GradPCAs) and ot
+ her graduate students participating in the program. Learning Objectives:
+  - Start thinking about their career development and aspirations early i
+ n their graduate education - Explore career possibilities - Build the fo
+ undational knowledge and skills of career development and job search - I
+ ncrease the awareness of support and resources available through the Cen
+ ter for Career Development Please register for the program if you are re
+ ady to commit to seven hours of meetings and activities that will accele
+ rate and elevate your career development journey.\nRegister: https://pri
+ nceton.joinhandshake.com/edu/events/2075118\nhttps://careerdevelopment.p
+ rinceton.edu/events/graduate-student-career-elevation-program-0
+URL:https://careerdevelopment.princeton.edu/events/graduate-student-caree
+ r-elevation-program-0
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -135,6 +125,62 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
+UID:61a812a23a272f3ee5b15817baf2ceea
+DTSTAMP:20261214T094020Z
+DTSTART:20270111T160000Z
+DTEND:20270111T170000Z
+SUMMARY:Academic Job Search Bootcamp: Understanding Job Descriptions & Re
+ cruiting Timelines
+DESCRIPTION:From the words on the page to the tone of the writing\, there
+  are many clues you can glean from a job description to understand the r
+ ole\, the institution and the timeframe from job posting to hire. Learn 
+ how to identify clues in a job description to inform the content of your
+  CV and cover letters\, and how to approach your job search as you work 
+ towards degree completion. This workshop is part of the Academic Job Sea
+ rch Bootcamp\, a series of programs covering the essentials of how to pr
+ epare for an academic job search. This series is recommended for Ph.D. s
+ tudents of all disciplines currently or considering applying for academi
+ c jobs in 2027. The workshop is open to graduate students of all years. 
+ You can find the full listing of the Academic Job Search Bootcamp progra
+ ms (https://princeton.joinhandshake.com/stu/events?collection=ALL&eventF
+ ormat=HYBRID&sort=RELEVANCE&date=ALL&labels=1102684\nRegister: https://a
+ pp.joinhandshake.com/edu/events/2075713\nhttps://careerdevelopment.princ
+ eton.edu/events/academic-job-search-bootcamp-understanding-job-descripti
+ ons-recruiting-timelines-0
+URL:https://careerdevelopment.princeton.edu/events/academic-job-search-bo
+ otcamp-understanding-job-descriptions-recruiting-timelines-0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:19794cbc37bd6ef53d50f4e923c42f4b
+DTSTAMP:20261214T094020Z
+DTSTART:20270111T173000Z
+DTEND:20270111T181500Z
+SUMMARY:Job Search Skill-Building Series: Finding Positions
+DESCRIPTION:In this program\, you will learn how to search for internship
+  and full-time opportunities beyond just Princeton supported internship 
+ and fellowship programs. This program is part of the three-part Job Sear
+ ch Skill-Building Series. Join us for any or all of this series to get r
+ eady for your search process. - Finding Positions - Jan. 11 from 12:30-1
+ :15 p.m. ET (Princeton time) (https://princeton.joinhandshake.com/edu/ev
+ ents/2074655) - Networking - Jan. 13 from 12:30-1:15 p.m. ET (Princeton 
+ time) (https://princeton.joinhandshake.com/edu/events/2074657) - Intervi
+ ewing - Jan. 15 from 12:30-1:30 p.m. ET (Princeton time) (https://prince
+ ton.joinhandshake.com/edu/events/2074659) This program is open to all Pr
+ inceton University undergraduates regardless of identity. Email careerde
+ velopment@princeton.edu to request accommodations at least two weeks pri
+ or to the program.\nRegister: https://princeton.joinhandshake.com/edu/ev
+ ents/2074655\nhttps://careerdevelopment.princeton.edu/events/job-search-
+ skill-building-series-finding-positions
+URL:https://careerdevelopment.princeton.edu/events/job-search-skill-build
+ ing-series-finding-positions
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
 UID:5d7596b97b31f3e78ca1d11e50e9a6ef
 DTSTAMP:20261207T094019Z
 DTSTART:20270112T050000Z
@@ -189,7 +235,7 @@ END:VEVENT
 END:VCALENDAR
 BEGIN:VEVENT
 UID:c183a6a4108fbf009d1d72a62281fe15
-DTSTAMP:20261207T094019Z
+DTSTAMP:20261214T094020Z
 DTSTART:20270112T050000Z
 DTEND:20270113T050000Z
 SUMMARY:Projects for Peace\, Pace Center - Application Deadline
@@ -197,32 +243,14 @@ DESCRIPTION:An opportunity for Princeton undergraduates to design their o
  wn grassroots peace project that they themselves will implement in the s
  ummer. After a competitive on campus process selected projects will then
   be forwarded to the national office for review. Selected projects will 
- be $10\,000 each for implementation (students may apply individually or 
- in a group). Note: This is a national program. Princeton will submit can
- didates and alternate to the Davis committee for review. Apply by Januar
- y 12\, 2027.\nhttps://careerdevelopment.princeton.edu/events/projects-pe
- ace-pace-center-application-deadline
+ be $10\,000 each for implementation (students may apply individually… 
+ Undergraduate Students [Internship Deadline](https://careerdevelopment.p
+ rinceton.edu/event-category/internship-deadline) Princeton University is
+  committed to equal opportunity and non-discrimination. To maximize exce
+ llence\, we seek talent from all segmen\nhttps://careerdevelopment.princ
+ eton.edu/events/projects-peace-pace-center-application-deadline
 URL:https://careerdevelopment.princeton.edu/events/projects-peace-pace-ce
  nter-application-deadline
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:0da0d097c4844d1b337c6f5825240b6f
-DTSTAMP:20261207T094019Z
-DTSTART:20270113T190000Z
-DTEND:20270113T201500Z
-SUMMARY:First Year Career Launchpad Cohort
-LOCATION:Zoom
-DESCRIPTION:This is a two-part cohort group designed to give first-year s
- tudents a head start on building skills and understanding their next ste
- ps for career exploration. The cohort meetings will be held on the follo
- wing dates: Meeting 1: January 13 at 2 p.m. ET on ZoomMeeting 2: January
-  20 at 2 p.m. ET on Zoom\nhttps://careerdevelopment.princeton.edu/events
- /first-year-career-launchpad-cohort
-URL:https://careerdevelopment.princeton.edu/events/first-year-career-laun
- chpad-cohort
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -5,59 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Princeton Events (all)
 BEGIN:VEVENT
-UID:b8d1d7497c8f8809d03ab3c2374c879d
-DTSTAMP:20261123T094019Z
-DTSTART:20261210T000000Z
-DTEND:20261210T013000Z
-SUMMARY:Candlelight Service of Lessons and Carols
-LOCATION:Chapel
-DESCRIPTION:A service of readings and music for Advent and Christmas\, fe
- aturing the Chapel Choir\, Department of Music ensembles\, and Princeton
-  University a cappella groups.\nhttps://chapel.princeton.edu/events/cand
- lelight-service-lessons-and-carols-3
-URL:https://chapel.princeton.edu/events/candlelight-service-lessons-and-c
- arols-3
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:99897b7208bda41010d0a22ace85a3da
-DTSTAMP:20261123T094019Z
-DTSTART:20261213T160000Z
-DTEND:20261213T170000Z
-SUMMARY:Sunday Worship Service
-LOCATION:Chapel
-DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
- d by the dean of religious life and of the chapel\, that draws students\
- , faculty\, staff\, and community members together to hear God’s word\
- , sing praises\, and pray for the University and the world. For those un
- able to attend in person\, this service will be live streamed on the ORL
-  YouTube page available through this link(Link is external) (https://www
- .youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.e
- du/events/sunday-worship-service-42
-URL:https://chapel.princeton.edu/events/sunday-worship-service-42
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
-UID:b68eff147620ace8d5c8dd532c50f953
-DTSTAMP:20261123T094019Z
-DTSTART:20261213T190000Z
-DTEND:20261213T200000Z
-SUMMARY:A Yuletide Feast for Organ and Brass
-LOCATION:Chapel
-DESCRIPTION:University Organist Eric Plutz is joined by Timberdale Brass 
- in a concert featuring music for brass quintet\, organ solo\, brass and 
- organ\, and carols for all to sing.\nhttps://chapel.princeton.edu/events
- /yuletide-feast-organ-and-brass-0
-URL:https://chapel.princeton.edu/events/yuletide-feast-organ-and-brass-0
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-END:VCALENDAR
-BEGIN:VEVENT
 UID:d303fa263bb5fb047e38b43e2610167c
 DTSTAMP:20261123T094019Z
 DTSTART:20261220T160000Z
@@ -184,6 +131,62 @@ DESCRIPTION:Sound healing practitioner Ruth Cunningham presents composed
  and improvised music for meditation\, contemplation\, and prayer.\nhttps
  ://chapel.princeton.edu/events/sound-journey-ruth-cunningham-6
 URL:https://chapel.princeton.edu/events/sound-journey-ruth-cunningham-6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:92d9629bae5175734847e9827639122b
+DTSTAMP:20261214T094020Z
+DTSTART:20270117T160000Z
+DTEND:20270117T170000Z
+SUMMARY:Sunday Worship Service
+LOCATION:Chapel
+DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
+ d by the dean of religious life and of the chapel\, that draws students\
+ , faculty\, staff\, and community members together to hear God’s word\
+ , sing praises\, and pray for the University and the world. For those un
+ able to attend in person\, this service will be live streamed on the ORL
+  YouTube page available through this link(Link is external (https://www.
+ youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.ed
+ u/events/sunday-worship-service-43
+URL:https://chapel.princeton.edu/events/sunday-worship-service-43
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:a215b72e64c5ff11a0430a818bce12f0
+DTSTAMP:20261214T094020Z
+DTSTART:20270124T160000Z
+DTEND:20270124T170000Z
+SUMMARY:Sunday Worship Service
+LOCATION:Chapel
+DESCRIPTION:Join us each Sunday for worship in the University Chapel\, le
+ d by the dean of religious life and of the chapel\, that draws students\
+ , faculty\, staff\, and community members together to hear God’s word\
+ , sing praises\, and pray for the University and the world. For those un
+ able to attend in person\, this service will be live streamed on the ORL
+  YouTube page available through this link(Link is external (https://www.
+ youtube.com/officeofreligiouslifeprinceton)\nhttps://chapel.princeton.ed
+ u/events/sunday-worship-service-43
+URL:https://chapel.princeton.edu/events/sunday-worship-service-43
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+BEGIN:VEVENT
+UID:b93388019a6ac00d54820fc1646be820
+DTSTAMP:20261214T094020Z
+DTSTART:20270128T010000Z
+DTEND:20270128T020000Z
+SUMMARY:Jazz Vespers
+LOCATION:Chapel
+DESCRIPTION:An inclusive experience of poetry\, music\, and quiet centeri
+ ng\, featuring jazz saxophonist Audrey Welber\, pianist Adam Faulk\, and
+  members of the Chapel Choir.\nhttps://chapel.princeton.edu/events/jazz-
+ vespers-12
+URL:https://chapel.princeton.edu/events/jazz-vespers-12
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
